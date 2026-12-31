@@ -1,0 +1,1107 @@
+{
+  "environment": {
+    "python": "3.12.3",
+    "clingo": "5.8.0",
+    "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "recorded_utc": "2026-12-31T05:43:54.543440+00:00",
+    "git_commit": "a37510e1fafa32f970c3b3dee2d3c9619f7be60f",
+    "git_status": "?? results/minimum-study-inst2-60s/\n?? results/minimum-study-inst3-60s/",
+    "source_sha256": {
+      "__init__.py": "ab16c6d363e9d2d58c0cd7613a29310c436bbc48f05486fb80c54937418b8a1f",
+      "cli.py": "dbb800b2050266c93dc905228c49034360c496580f253d289e90ba0d9a808b73",
+      "domain.py": "47f963872ca800ace489e5547dd0c83a45aafb5df79c03175bc233307dbf405e",
+      "encodings/warehouse.lp": "9e5bd6c1515a0cba1d532b3bf54387aad078d3573f5ac1e57101a076e47c4583",
+      "replay.py": "554d44ee0bb256957b3251565ef1b42a51b1df6865dc7e7b2e24b0f8af0d0db8",
+      "solver.py": "44f41353677ad309dbc400118411f8977486e217fac57d338e2b6e9df0457595",
+      "visualize.py": "e3b26f95b3460dd9e605bd101ccc8f9d7a8c423f690e78773c04742276f5ad1a",
+      "worker.py": "3da5f75dd840c249c6d862c148d89cc2c606317d97408ce1a854b8d108a0155a"
+    }
+  },
+  "instance": "inst4.asp",
+  "input_sha256": "876a6e9327d493bb248522b7add9a4a7355bc1bc232d7c8d30417f5242436a8d",
+  "status": "SAT",
+  "minimum_makespan_proven": true,
+  "claim_scope": "This exact finite, fully observed warehouse model and supplied instance only.",
+  "canonical_input_sha256": "f33d7c194212f3fe843a88558e97ece2ca2e1942165867050358c365caf33def",
+  "max_horizon": 13,
+  "fixed_horizon": null,
+  "timeout_per_attempt_seconds": 60.0,
+  "python": "3.12.3",
+  "attempts": [
+    {
+      "status": "UNSAT",
+      "horizon": 0,
+      "ground_seconds": 0.0014713079999637557,
+      "solve_seconds": 9.264400023312191e-05,
+      "actions": [],
+      "clingo": "5.8.0",
+      "messages": [],
+      "wall_seconds": 0.03819258599969544
+    },
+    {
+      "status": "UNSAT",
+      "horizon": 1,
+      "ground_seconds": 0.0015471799997612834,
+      "solve_seconds": 9.565500022290507e-05,
+      "actions": [],
+      "clingo": "5.8.0",
+      "messages": [],
+      "wall_seconds": 0.038673481000387255
+    },
+    {
+      "status": "UNSAT",
+      "horizon": 2,
+      "ground_seconds": 0.001866719000190642,
+      "solve_seconds": 0.00011111300000266056,
+      "actions": [],
+      "clingo": "5.8.0",
+      "messages": [],
+      "wall_seconds": 0.039976174000003084
+    },
+    {
+      "status": "UNSAT",
+      "horizon": 3,
+      "ground_seconds": 0.0027998299997307186,
+      "solve_seconds": 0.00040453000019624596,
+      "actions": [],
+      "clingo": "5.8.0",
+      "messages": [],
+      "wall_seconds": 0.03988713699982327
+    },
+    {
+      "status": "UNSAT",
+      "horizon": 4,
+      "ground_seconds": 0.005001422000077582,
+      "solve_seconds": 0.0022870329999022943,
+      "actions": [],
+      "clingo": "5.8.0",
+      "messages": [],
+      "wall_seconds": 0.04342247500017038
+    },
+    {
+      "status": "UNSAT",
+      "horizon": 5,
+      "ground_seconds": 0.008562469000025885,
+      "solve_seconds": 0.005925249000028998,
+      "actions": [],
+      "clingo": "5.8.0",
+      "messages": [],
+      "wall_seconds": 0.05098216999977012
+    },
+    {
+      "status": "UNSAT",
+      "horizon": 6,
+      "ground_seconds": 0.014291290000073786,
+      "solve_seconds": 0.012671323000176926,
+      "actions": [],
+      "clingo": "5.8.0",
+      "messages": [],
+      "wall_seconds": 0.06385739500001364
+    },
+    {
+      "status": "UNSAT",
+      "horizon": 7,
+      "ground_seconds": 0.02271115199982887,
+      "solve_seconds": 0.03436545100021249,
+      "actions": [],
+      "clingo": "5.8.0",
+      "messages": [],
+      "wall_seconds": 0.09558877399967969
+    },
+    {
+      "status": "UNSAT",
+      "horizon": 8,
+      "ground_seconds": 0.03384129000005487,
+      "solve_seconds": 0.1961868759999561,
+      "actions": [],
+      "clingo": "5.8.0",
+      "messages": [],
+      "wall_seconds": 0.27011934299980567
+    },
+    {
+      "status": "UNSAT",
+      "horizon": 9,
+      "ground_seconds": 0.049713999000232434,
+      "solve_seconds": 0.8739949129999331,
+      "actions": [],
+      "clingo": "5.8.0",
+      "messages": [],
+      "wall_seconds": 0.9647784490002778
+    },
+    {
+      "status": "SAT",
+      "horizon": 10,
+      "ground_seconds": 0.07402613499971267,
+      "solve_seconds": 0.25420378500029983,
+      "actions": [
+        "occurs(object(robot,1),deliver(2,2,1),9).",
+        "occurs(object(robot,1),deliver(3,2,2),10).",
+        "occurs(object(robot,1),move(-1,0),2).",
+        "occurs(object(robot,1),move(-1,0),3).",
+        "occurs(object(robot,1),move(0,-1),4).",
+        "occurs(object(robot,1),move(0,-1),6).",
+        "occurs(object(robot,1),move(1,0),7).",
+        "occurs(object(robot,1),pickup,5).",
+        "occurs(object(robot,2),deliver(1,1,1),10).",
+        "occurs(object(robot,2),move(-1,0),3).",
+        "occurs(object(robot,2),move(-1,0),9).",
+        "occurs(object(robot,2),move(0,-1),1).",
+        "occurs(object(robot,2),move(0,1),5).",
+        "occurs(object(robot,2),move(0,1),7).",
+        "occurs(object(robot,2),move(1,0),6).",
+        "occurs(object(robot,2),pickup,2).",
+        "occurs(object(robot,2),pickup,8).",
+        "occurs(object(robot,2),putdown,4)."
+      ],
+      "clingo": "5.8.0",
+      "messages": [],
+      "wall_seconds": 0.37080249300015566,
+      "validation": {
+        "valid": true,
+        "orders_fulfilled": true,
+        "makespan_steps": 10,
+        "individual_actions": 18,
+        "action_counts": {
+          "move": 11,
+          "pickup": 3,
+          "putdown": 1,
+          "deliver": 3
+        },
+        "parallel_steps": 8
+      }
+    }
+  ],
+  "actions": [
+    "occurs(object(robot,1),deliver(2,2,1),9).",
+    "occurs(object(robot,1),deliver(3,2,2),10).",
+    "occurs(object(robot,1),move(-1,0),2).",
+    "occurs(object(robot,1),move(-1,0),3).",
+    "occurs(object(robot,1),move(0,-1),4).",
+    "occurs(object(robot,1),move(0,-1),6).",
+    "occurs(object(robot,1),move(1,0),7).",
+    "occurs(object(robot,1),pickup,5).",
+    "occurs(object(robot,2),deliver(1,1,1),10).",
+    "occurs(object(robot,2),move(-1,0),3).",
+    "occurs(object(robot,2),move(-1,0),9).",
+    "occurs(object(robot,2),move(0,-1),1).",
+    "occurs(object(robot,2),move(0,1),5).",
+    "occurs(object(robot,2),move(0,1),7).",
+    "occurs(object(robot,2),move(1,0),6).",
+    "occurs(object(robot,2),pickup,2).",
+    "occurs(object(robot,2),pickup,8).",
+    "occurs(object(robot,2),putdown,4)."
+  ],
+  "replay": {
+    "valid": true,
+    "orders_fulfilled": true,
+    "makespan_steps": 10,
+    "individual_actions": 18,
+    "action_counts": {
+      "move": 11,
+      "pickup": 3,
+      "putdown": 1,
+      "deliver": 3
+    },
+    "parallel_steps": 8,
+    "frames": [
+      {
+        "step": 0,
+        "robots": [
+          {
+            "id": "1",
+            "x": 4,
+            "y": 3,
+            "shelf": null
+          },
+          {
+            "id": "2",
+            "x": 2,
+            "y": 2,
+            "shelf": null
+          }
+        ],
+        "shelves": [
+          {
+            "id": "1",
+            "x": 3,
+            "y": 3
+          },
+          {
+            "id": "2",
+            "x": 2,
+            "y": 1
+          },
+          {
+            "id": "3",
+            "x": 2,
+            "y": 3
+          },
+          {
+            "id": "4",
+            "x": 2,
+            "y": 2
+          },
+          {
+            "id": "5",
+            "x": 3,
+            "y": 2
+          },
+          {
+            "id": "6",
+            "x": 1,
+            "y": 2
+          }
+        ],
+        "stock": [
+          {
+            "product": "1",
+            "shelf": "3",
+            "units": 1
+          },
+          {
+            "product": "2",
+            "shelf": "4",
+            "units": 3
+          }
+        ],
+        "remaining": [
+          {
+            "order": "1",
+            "product": "1",
+            "units": 1
+          },
+          {
+            "order": "2",
+            "product": "2",
+            "units": 1
+          },
+          {
+            "order": "3",
+            "product": "2",
+            "units": 2
+          }
+        ],
+        "actions": []
+      },
+      {
+        "step": 1,
+        "robots": [
+          {
+            "id": "1",
+            "x": 4,
+            "y": 3,
+            "shelf": null
+          },
+          {
+            "id": "2",
+            "x": 2,
+            "y": 1,
+            "shelf": null
+          }
+        ],
+        "shelves": [
+          {
+            "id": "1",
+            "x": 3,
+            "y": 3
+          },
+          {
+            "id": "2",
+            "x": 2,
+            "y": 1
+          },
+          {
+            "id": "3",
+            "x": 2,
+            "y": 3
+          },
+          {
+            "id": "4",
+            "x": 2,
+            "y": 2
+          },
+          {
+            "id": "5",
+            "x": 3,
+            "y": 2
+          },
+          {
+            "id": "6",
+            "x": 1,
+            "y": 2
+          }
+        ],
+        "stock": [
+          {
+            "product": "1",
+            "shelf": "3",
+            "units": 1
+          },
+          {
+            "product": "2",
+            "shelf": "4",
+            "units": 3
+          }
+        ],
+        "remaining": [
+          {
+            "order": "1",
+            "product": "1",
+            "units": 1
+          },
+          {
+            "order": "2",
+            "product": "2",
+            "units": 1
+          },
+          {
+            "order": "3",
+            "product": "2",
+            "units": 2
+          }
+        ],
+        "actions": [
+          "occurs(object(robot,2),move(0,-1),1)."
+        ]
+      },
+      {
+        "step": 2,
+        "robots": [
+          {
+            "id": "1",
+            "x": 3,
+            "y": 3,
+            "shelf": null
+          },
+          {
+            "id": "2",
+            "x": 2,
+            "y": 1,
+            "shelf": "2"
+          }
+        ],
+        "shelves": [
+          {
+            "id": "1",
+            "x": 3,
+            "y": 3
+          },
+          {
+            "id": "2",
+            "x": 2,
+            "y": 1
+          },
+          {
+            "id": "3",
+            "x": 2,
+            "y": 3
+          },
+          {
+            "id": "4",
+            "x": 2,
+            "y": 2
+          },
+          {
+            "id": "5",
+            "x": 3,
+            "y": 2
+          },
+          {
+            "id": "6",
+            "x": 1,
+            "y": 2
+          }
+        ],
+        "stock": [
+          {
+            "product": "1",
+            "shelf": "3",
+            "units": 1
+          },
+          {
+            "product": "2",
+            "shelf": "4",
+            "units": 3
+          }
+        ],
+        "remaining": [
+          {
+            "order": "1",
+            "product": "1",
+            "units": 1
+          },
+          {
+            "order": "2",
+            "product": "2",
+            "units": 1
+          },
+          {
+            "order": "3",
+            "product": "2",
+            "units": 2
+          }
+        ],
+        "actions": [
+          "occurs(object(robot,1),move(-1,0),2).",
+          "occurs(object(robot,2),pickup,2)."
+        ]
+      },
+      {
+        "step": 3,
+        "robots": [
+          {
+            "id": "1",
+            "x": 2,
+            "y": 3,
+            "shelf": null
+          },
+          {
+            "id": "2",
+            "x": 1,
+            "y": 1,
+            "shelf": "2"
+          }
+        ],
+        "shelves": [
+          {
+            "id": "1",
+            "x": 3,
+            "y": 3
+          },
+          {
+            "id": "2",
+            "x": 1,
+            "y": 1
+          },
+          {
+            "id": "3",
+            "x": 2,
+            "y": 3
+          },
+          {
+            "id": "4",
+            "x": 2,
+            "y": 2
+          },
+          {
+            "id": "5",
+            "x": 3,
+            "y": 2
+          },
+          {
+            "id": "6",
+            "x": 1,
+            "y": 2
+          }
+        ],
+        "stock": [
+          {
+            "product": "1",
+            "shelf": "3",
+            "units": 1
+          },
+          {
+            "product": "2",
+            "shelf": "4",
+            "units": 3
+          }
+        ],
+        "remaining": [
+          {
+            "order": "1",
+            "product": "1",
+            "units": 1
+          },
+          {
+            "order": "2",
+            "product": "2",
+            "units": 1
+          },
+          {
+            "order": "3",
+            "product": "2",
+            "units": 2
+          }
+        ],
+        "actions": [
+          "occurs(object(robot,1),move(-1,0),3).",
+          "occurs(object(robot,2),move(-1,0),3)."
+        ]
+      },
+      {
+        "step": 4,
+        "robots": [
+          {
+            "id": "1",
+            "x": 2,
+            "y": 2,
+            "shelf": null
+          },
+          {
+            "id": "2",
+            "x": 1,
+            "y": 1,
+            "shelf": null
+          }
+        ],
+        "shelves": [
+          {
+            "id": "1",
+            "x": 3,
+            "y": 3
+          },
+          {
+            "id": "2",
+            "x": 1,
+            "y": 1
+          },
+          {
+            "id": "3",
+            "x": 2,
+            "y": 3
+          },
+          {
+            "id": "4",
+            "x": 2,
+            "y": 2
+          },
+          {
+            "id": "5",
+            "x": 3,
+            "y": 2
+          },
+          {
+            "id": "6",
+            "x": 1,
+            "y": 2
+          }
+        ],
+        "stock": [
+          {
+            "product": "1",
+            "shelf": "3",
+            "units": 1
+          },
+          {
+            "product": "2",
+            "shelf": "4",
+            "units": 3
+          }
+        ],
+        "remaining": [
+          {
+            "order": "1",
+            "product": "1",
+            "units": 1
+          },
+          {
+            "order": "2",
+            "product": "2",
+            "units": 1
+          },
+          {
+            "order": "3",
+            "product": "2",
+            "units": 2
+          }
+        ],
+        "actions": [
+          "occurs(object(robot,1),move(0,-1),4).",
+          "occurs(object(robot,2),putdown,4)."
+        ]
+      },
+      {
+        "step": 5,
+        "robots": [
+          {
+            "id": "1",
+            "x": 2,
+            "y": 2,
+            "shelf": "4"
+          },
+          {
+            "id": "2",
+            "x": 1,
+            "y": 2,
+            "shelf": null
+          }
+        ],
+        "shelves": [
+          {
+            "id": "1",
+            "x": 3,
+            "y": 3
+          },
+          {
+            "id": "2",
+            "x": 1,
+            "y": 1
+          },
+          {
+            "id": "3",
+            "x": 2,
+            "y": 3
+          },
+          {
+            "id": "4",
+            "x": 2,
+            "y": 2
+          },
+          {
+            "id": "5",
+            "x": 3,
+            "y": 2
+          },
+          {
+            "id": "6",
+            "x": 1,
+            "y": 2
+          }
+        ],
+        "stock": [
+          {
+            "product": "1",
+            "shelf": "3",
+            "units": 1
+          },
+          {
+            "product": "2",
+            "shelf": "4",
+            "units": 3
+          }
+        ],
+        "remaining": [
+          {
+            "order": "1",
+            "product": "1",
+            "units": 1
+          },
+          {
+            "order": "2",
+            "product": "2",
+            "units": 1
+          },
+          {
+            "order": "3",
+            "product": "2",
+            "units": 2
+          }
+        ],
+        "actions": [
+          "occurs(object(robot,1),pickup,5).",
+          "occurs(object(robot,2),move(0,1),5)."
+        ]
+      },
+      {
+        "step": 6,
+        "robots": [
+          {
+            "id": "1",
+            "x": 2,
+            "y": 1,
+            "shelf": "4"
+          },
+          {
+            "id": "2",
+            "x": 2,
+            "y": 2,
+            "shelf": null
+          }
+        ],
+        "shelves": [
+          {
+            "id": "1",
+            "x": 3,
+            "y": 3
+          },
+          {
+            "id": "2",
+            "x": 1,
+            "y": 1
+          },
+          {
+            "id": "3",
+            "x": 2,
+            "y": 3
+          },
+          {
+            "id": "4",
+            "x": 2,
+            "y": 1
+          },
+          {
+            "id": "5",
+            "x": 3,
+            "y": 2
+          },
+          {
+            "id": "6",
+            "x": 1,
+            "y": 2
+          }
+        ],
+        "stock": [
+          {
+            "product": "1",
+            "shelf": "3",
+            "units": 1
+          },
+          {
+            "product": "2",
+            "shelf": "4",
+            "units": 3
+          }
+        ],
+        "remaining": [
+          {
+            "order": "1",
+            "product": "1",
+            "units": 1
+          },
+          {
+            "order": "2",
+            "product": "2",
+            "units": 1
+          },
+          {
+            "order": "3",
+            "product": "2",
+            "units": 2
+          }
+        ],
+        "actions": [
+          "occurs(object(robot,1),move(0,-1),6).",
+          "occurs(object(robot,2),move(1,0),6)."
+        ]
+      },
+      {
+        "step": 7,
+        "robots": [
+          {
+            "id": "1",
+            "x": 3,
+            "y": 1,
+            "shelf": "4"
+          },
+          {
+            "id": "2",
+            "x": 2,
+            "y": 3,
+            "shelf": null
+          }
+        ],
+        "shelves": [
+          {
+            "id": "1",
+            "x": 3,
+            "y": 3
+          },
+          {
+            "id": "2",
+            "x": 1,
+            "y": 1
+          },
+          {
+            "id": "3",
+            "x": 2,
+            "y": 3
+          },
+          {
+            "id": "4",
+            "x": 3,
+            "y": 1
+          },
+          {
+            "id": "5",
+            "x": 3,
+            "y": 2
+          },
+          {
+            "id": "6",
+            "x": 1,
+            "y": 2
+          }
+        ],
+        "stock": [
+          {
+            "product": "1",
+            "shelf": "3",
+            "units": 1
+          },
+          {
+            "product": "2",
+            "shelf": "4",
+            "units": 3
+          }
+        ],
+        "remaining": [
+          {
+            "order": "1",
+            "product": "1",
+            "units": 1
+          },
+          {
+            "order": "2",
+            "product": "2",
+            "units": 1
+          },
+          {
+            "order": "3",
+            "product": "2",
+            "units": 2
+          }
+        ],
+        "actions": [
+          "occurs(object(robot,1),move(1,0),7).",
+          "occurs(object(robot,2),move(0,1),7)."
+        ]
+      },
+      {
+        "step": 8,
+        "robots": [
+          {
+            "id": "1",
+            "x": 3,
+            "y": 1,
+            "shelf": "4"
+          },
+          {
+            "id": "2",
+            "x": 2,
+            "y": 3,
+            "shelf": "3"
+          }
+        ],
+        "shelves": [
+          {
+            "id": "1",
+            "x": 3,
+            "y": 3
+          },
+          {
+            "id": "2",
+            "x": 1,
+            "y": 1
+          },
+          {
+            "id": "3",
+            "x": 2,
+            "y": 3
+          },
+          {
+            "id": "4",
+            "x": 3,
+            "y": 1
+          },
+          {
+            "id": "5",
+            "x": 3,
+            "y": 2
+          },
+          {
+            "id": "6",
+            "x": 1,
+            "y": 2
+          }
+        ],
+        "stock": [
+          {
+            "product": "1",
+            "shelf": "3",
+            "units": 1
+          },
+          {
+            "product": "2",
+            "shelf": "4",
+            "units": 3
+          }
+        ],
+        "remaining": [
+          {
+            "order": "1",
+            "product": "1",
+            "units": 1
+          },
+          {
+            "order": "2",
+            "product": "2",
+            "units": 1
+          },
+          {
+            "order": "3",
+            "product": "2",
+            "units": 2
+          }
+        ],
+        "actions": [
+          "occurs(object(robot,2),pickup,8)."
+        ]
+      },
+      {
+        "step": 9,
+        "robots": [
+          {
+            "id": "1",
+            "x": 3,
+            "y": 1,
+            "shelf": "4"
+          },
+          {
+            "id": "2",
+            "x": 1,
+            "y": 3,
+            "shelf": "3"
+          }
+        ],
+        "shelves": [
+          {
+            "id": "1",
+            "x": 3,
+            "y": 3
+          },
+          {
+            "id": "2",
+            "x": 1,
+            "y": 1
+          },
+          {
+            "id": "3",
+            "x": 1,
+            "y": 3
+          },
+          {
+            "id": "4",
+            "x": 3,
+            "y": 1
+          },
+          {
+            "id": "5",
+            "x": 3,
+            "y": 2
+          },
+          {
+            "id": "6",
+            "x": 1,
+            "y": 2
+          }
+        ],
+        "stock": [
+          {
+            "product": "1",
+            "shelf": "3",
+            "units": 1
+          },
+          {
+            "product": "2",
+            "shelf": "4",
+            "units": 2
+          }
+        ],
+        "remaining": [
+          {
+            "order": "1",
+            "product": "1",
+            "units": 1
+          },
+          {
+            "order": "2",
+            "product": "2",
+            "units": 0
+          },
+          {
+            "order": "3",
+            "product": "2",
+            "units": 2
+          }
+        ],
+        "actions": [
+          "occurs(object(robot,1),deliver(2,2,1),9).",
+          "occurs(object(robot,2),move(-1,0),9)."
+        ]
+      },
+      {
+        "step": 10,
+        "robots": [
+          {
+            "id": "1",
+            "x": 3,
+            "y": 1,
+            "shelf": "4"
+          },
+          {
+            "id": "2",
+            "x": 1,
+            "y": 3,
+            "shelf": "3"
+          }
+        ],
+        "shelves": [
+          {
+            "id": "1",
+            "x": 3,
+            "y": 3
+          },
+          {
+            "id": "2",
+            "x": 1,
+            "y": 1
+          },
+          {
+            "id": "3",
+            "x": 1,
+            "y": 3
+          },
+          {
+            "id": "4",
+            "x": 3,
+            "y": 1
+          },
+          {
+            "id": "5",
+            "x": 3,
+            "y": 2
+          },
+          {
+            "id": "6",
+            "x": 1,
+            "y": 2
+          }
+        ],
+        "stock": [
+          {
+            "product": "1",
+            "shelf": "3",
+            "units": 0
+          },
+          {
+            "product": "2",
+            "shelf": "4",
+            "units": 0
+          }
+        ],
+        "remaining": [
+          {
+            "order": "1",
+            "product": "1",
+            "units": 0
+          },
+          {
+            "order": "2",
+            "product": "2",
+            "units": 0
+          },
+          {
+            "order": "3",
+            "product": "2",
+            "units": 0
+          }
+        ],
+        "actions": [
+          "occurs(object(robot,1),deliver(3,2,2),10).",
+          "occurs(object(robot,2),deliver(1,1,1),10)."
+        ]
+      }
+    ]
+  }
+}
