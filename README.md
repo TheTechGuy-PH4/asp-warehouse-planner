@@ -14,9 +14,17 @@ The course submission is preserved as historical evidence. Its embedded schedule
 - A command line interface that saves plans, checked traces, source hashes, and an offline replay page.
 - A new two-cell example with a **proven minimum of three time steps**.
 - Independent validation of the **provided 13-step, 24-action worked example**.
-- Five unchanged course instances, five freshly generated checked plans, and preserved earlier time-limit outcomes.
+- Five unchanged course instances, recorded minimum-makespan studies, and preserved earlier feasible plans and time-limit outcomes.
 
-**All five supplied course instances now have independently checked 13-step schedules.** Instances 1–2 were resolved on The MadLab desktop after earlier cloud attempts timed out; instances 3–5 use the preserved cloud runs. The five schedules use 24, 24, 22, 22, and 23 individual robot actions, respectively. **Shortest makespan remains unproven for these instances.** See [results and limits](docs/RESULTS.md) and the [next study protocol](docs/MINIMUM_STUDY_PROTOCOL.md).
+**The ascending-horizon studies establish minimum schedules of 13, 11, 7, 10 and 6 time steps for the five supplied instances, respectively, under this encoded model.** All five selected plans pass independent replay. The recorded searches contain 47 shorter-horizon UNSAT results and five SAT results. Individual action counts are descriptive; they were not minimized. The original 13-step feasible schedules and earlier timeouts remain preserved. See [results and scope](docs/RESULTS.md) and the [minimum-study protocol](docs/MINIMUM_STUDY_PROTOCOL.md).
+
+| Instance | Minimum time steps until every order is fulfilled | Actions in the selected plan | Fewer steps than its earlier 13-step feasible schedule |
+|---|---:|---:|---:|
+| 1 | 13 | 24 | 0 |
+| 2 | 11 | 22 | 2 |
+| 3 | 7 | 12 | 6 |
+| 4 | 10 | 18 | 3 |
+| 5 | 6 | 11 | 7 |
 
 ## See a checked warehouse state
 
@@ -52,7 +60,7 @@ For a bounded feasibility attempt on a course instance:
 warehouse-plan solve instances/inst1.asp --fixed-horizon 13 --timeout 30 --out results/my-inst1-attempt
 ```
 
-A fixed-horizon solution would establish feasibility, not a shortest plan. A timeout means the attempt is unresolved; it does not mean the warehouse cannot fulfill its orders. Larger horizons can be expensive. No scalability result is claimed.
+A fixed-horizon solution establishes feasibility; it does not establish a shortest plan. A timeout means the attempt is unresolved; it does not mean the warehouse cannot fulfill its orders. Larger horizons can be expensive. No scalability result is claimed.
 
 ## Check an existing plan
 
@@ -83,11 +91,12 @@ A time step is an abstract synchronized action slot, not a measured second. The 
 python -m unittest discover -s tests -v
 python scripts/check_frozen_results.py
 python scripts/summarize_benchmarks.py
+python scripts/summarize_minimum_study.py
 python scripts/audit_originals.py
 python -m compileall -q src scripts tests
 ```
 
-The original-file audit verifies all 45 hashes when the ignored local archive is present. In a clean clone, it verifies the tracked historical encoding and reports the archive as unavailable. Frozen-result checking covers seven traces: the supplied example, the tiny demo, and all five generated course-instance plans. It also verifies 48 evidence files, original copies, consolidated run metadata, and the tiny example's lower-horizon proofs. Initial desktop verification passed 35 tests; the expanded evidence suite adds seven regression tests. Linux and Windows CI passed for the initial release and desktop-results commit. The repository remains private.
+The original-file audit verifies all 45 hashes when the ignored local archive is present. In a clean clone, it verifies the tracked historical encoding and reports the archive as unavailable. Frozen-result checking covers 12 traces: the supplied example, tiny demo, five fixed-horizon course plans and five selected minimum schedules. It verifies the evidence manifest, original copies, consolidated records, shorter-horizon status sequences and saved independent cross-check records; it repeats the tiny demo's lower-horizon solves. Larger UNSAT conclusions are not standalone proof certificates. Initial desktop verification passed 35 tests; the maintained regression suite is expanded with each evidence revision. Linux and Windows CI passed for the earlier releases. The repository remains private.
 
 ## Files
 

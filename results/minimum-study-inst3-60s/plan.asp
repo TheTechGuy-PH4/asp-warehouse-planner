@@ -1,0 +1,12 @@
+occurs(object(robot,1),move(-1,0),1).
+occurs(object(robot,2),move(1,0),1).
+occurs(object(robot,1),move(-1,0),2).
+occurs(object(robot,1),move(0,-1),3).
+occurs(object(robot,2),pickup,3).
+occurs(object(robot,1),pickup,4).
+occurs(object(robot,2),move(0,-1),4).
+occurs(object(robot,1),move(1,0),5).
+occurs(object(robot,2),deliver(2,4,1),5).
+occurs(object(robot,1),move(0,-1),6).
+occurs(object(robot,2),move(1,0),6).
+occurs(object(robot,1),deliver(1,2,1),7).

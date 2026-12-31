@@ -1,0 +1,9 @@
+instance,minimum_time_steps,selected_plan_actions,earlier_feasible_time_steps,fewer_time_steps,shorter_horizons_recorded_unsat,sum_attempt_wall_seconds,source_commit,git_status_at_execution
+inst1.asp,13,24,13,0,13,35.79375255700006,217b5c74994959ff4538687ffc9a97415dd09fff,
+inst2.asp,11,22,13,2,11,3.8360426909994203,a37510e1fafa32f970c3b3dee2d3c9619f7be60f,
+inst3.asp,7,12,13,6,7,0.3912315029997444,a37510e1fafa32f970c3b3dee2d3c9619f7be60f,?? results/minimum-study-inst2-60s/
+inst4.asp,10,18,13,3,10,2.016280476999782,a37510e1fafa32f970c3b3dee2d3c9619f7be60f,"?? results/minimum-study-inst2-60s/
+?? results/minimum-study-inst3-60s/"
+inst5.asp,6,11,13,7,6,0.31337008400032573,a37510e1fafa32f970c3b3dee2d3c9619f7be60f,"?? results/minimum-study-inst2-60s/
+?? results/minimum-study-inst3-60s/
+?? results/minimum-study-inst4-60s/"

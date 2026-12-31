@@ -57,3 +57,27 @@ Repeat installation and tests in The MadLab WSL environment; inspect the viewer 
 - Local expanded suite: 42 tests passed; 48 frozen files and seven replay traces verified.
 - All five instances have feasible 13-step schedules; minimum makespan remains unproven.
 - Added an ascending-horizon minimum-study protocol. Interactive viewer review and publication-scope review remain pending.
+
+## Minimum-makespan desktop studies — 2026-12-30
+
+- Pushed study evidence at `40e2f15813ee77715b70af1fac77bbb28cfb8532`.
+- Audited minima: instances 1–5 finish in 13, 11, 7, 10 and 6 time steps.
+- Selected plan action counts: 24, 22, 12, 18 and 11. Individual action counts were not minimized.
+- All 52 desktop attempt records are complete: 47 shorter horizons UNSAT, followed by five SAT results. No timeout or unknown bound was skipped.
+- Independently reconstructed every winning plan and matched its saved trace, both action lists, metrics, instance hashes and all eight package-source hashes.
+- Instance 1 used core source commit `217b5c7`; instances 2–5 used `a37510e`. Core source hashes are identical.
+- Instances 1–2 recorded clean trees. Instances 3–5 recorded untracked prior result directories; their source hashes match, and their Git statuses remain unaltered.
+- Added a minimum-study index/CSV, strict audit checks, regression tests and frozen coverage of all five studies.
+- Original reports, example, fixed-horizon plans and initial timeout results remain unchanged.
+- These are model-specific minimum results based on clingo's completed search conclusions, not standalone UNSAT certificates or physical robot safety claims.
+
+## Independent cloud rerun and evidence integration — 2026-12-30
+
+- Repeated every shorter horizon without fixed actions and checked all five saved winning plans in ASP.
+- Initial 60-second cloud attempt: instance 1 at horizon 12 timed out; the other four instances completed. Preserved the incomplete record.
+- New 180-second cloud rerun: all 47 shorter horizons UNSAT and all five fixed-plan checks SAT. Replays match the saved metrics.
+- These are repeated clingo conclusions, not independently checkable UNSAT certificates.
+- Frozen CI coverage now includes 82 files and 12 traces, plus strict checks of the 52 desktop attempt records and the completed cloud recheck.
+- Added 17 minimum-evidence regression tests to the prior 42-test suite.
+- Core planning/replay package and original coursework remain unchanged.
+- Interactive browser review and third-party redistribution review remain open; the repository remains private.
