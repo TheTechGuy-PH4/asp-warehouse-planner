@@ -1,0 +1,28 @@
+{
+  "revision_date_local": "2026-12-30",
+  "timezone": "America/Phoenix",
+  "scope": "Cloud audit and package preparation; desktop and remote CI pending",
+  "unit_tests_passed": 35,
+  "unit_tests_failed": 0,
+  "original_archive_hashes_verified": 45,
+  "tracked_original_files_verified": 13,
+  "frozen_evidence_files_verified": 35,
+  "independently_checked_trace_count": 5,
+  "tiny_demo_minimum_makespan_proven": 3,
+  "course_instance_fresh_generation_at_horizon_13": {
+    "inst1": "TIMEOUT",
+    "inst2": "TIMEOUT",
+    "inst3": "SAT, independently replayed",
+    "inst4": "SAT, independently replayed",
+    "inst5": "SAT, independently replayed"
+  },
+  "final_probe_timeout_seconds": 15,
+  "minimum_proven_for_course_instances": false,
+  "compileall_passed": true,
+  "svg_preview_visually_inspected": true,
+  "browser_interaction_review_completed": false,
+  "desktop_checks_completed": false,
+  "remote_ci_completed": false,
+  "github_repository_created": false,
+  "original_reports_modified": false
+}

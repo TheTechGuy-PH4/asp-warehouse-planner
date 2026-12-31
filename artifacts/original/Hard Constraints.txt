@@ -1,0 +1,53 @@
+% --- Existing init/2 facts (from Final_Project_ASP_Code.asp) ---
+% (keep all your init(object(...), value(...)). facts here)
+
+% -------------------------------------------------------------------
+% Hard constraints (collision‐avoidance, action preconditions, highways)
+% -------------------------------------------------------------------
+
+% 1. No two robots occupy the same cell at the same time:
+:- holds(object(robot,R1), at(pair(X,Y)), T),
+   holds(object(robot,R2), at(pair(X,Y)), T),
+   R1 != R2.
+
+% 2. No robot carrying a shelf collides with other shelves:
+:- holds(object(robot,R), at(pair(X,Y)), T),
+   holds(object(shelf,S),  at(pair(X,Y)), T),
+   holds(object(robot,R), carries(S2), T),
+   S != S2.
+
+% 3. No swapping: two robots cannot swap positions in one step:
+:- occurs(object(robot,R1), move(DX,DY), T),
+   occurs(object(robot,R2), move(-DX,-DY), T),
+   holds(object(robot,R1), at(pair(X,Y)), T-1),
+   holds(object(robot,R2), at(pair(X2,Y2)), T-1),
+   X2 = X + DX, Y2 = Y + DY,
+   R1 != R2.
+
+% 4. Cannot put down a shelf on a highway cell:
+:- occurs(object(robot,R), putdown, T),
+   holds(object(robot,R), at(pair(X,Y)), T-1),
+   init(object(highway,_H), value(at,pair(X,Y))).
+
+% 5. Pickup precondition: shelf must be present and robot not already carrying one:
+:- occurs(object(robot,R), pickup, T),
+   holds(object(robot,R), carries(_), T-1).
+:- occurs(object(robot,R), pickup, T),
+   not holds(object(shelf,S), at(pair(X,Y)), T-1),
+   holds(object(robot,R), at(pair(X,Y)), T-1).
+
+% 6. Deliver precondition: must be at the correct picking station and have enough units:
+:- occurs(object(robot,R), deliver(O,I,U), T),
+   holds(object(robot,R), at(pair(Xp,Yp)), T-1),
+   not init(object(pickingStation,O), value(at,pair(Xp,Yp))).
+:- occurs(object(robot,R), deliver(O,I,U), T),
+   not holds(object(robot,R), carries(S), T-1),
+   holds(object(product,I), value(on,pair(S,Q)), T-1),
+   Q < U.
+
+% 7. Time zero initialization:
+holds(object(robot,R), at(pair(X,Y)), 0) :- init(object(robot,R), value(at,pair(X,Y))).
+holds(object(shelf,S),  at(pair(X,Y)), 0) :- init(object(shelf,S),  value(at,pair(X,Y))).
+holds(object(product,I), value(on,pair(S,Q)), 0) :- init(object(product,I),  value(on,pair(S,Q))).
+
+% (plus your dynamic rules for holds/3 and effect axioms for move/pickup/deliver/putdown)

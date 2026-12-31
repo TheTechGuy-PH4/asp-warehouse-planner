@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "clingo": "5.8.0",
+  "original_archive_files_verified": 45,
+  "archive_available": true,
+  "original_source_sha256": "1682844ea78feb78f3f03f18325ec29abd7729da4ff57c82b4aa5e930054c3d5",
+  "original_program_status": "SAT",
+  "original_embedded_init_facts": 44,
+  "provided_inst1_init_facts": 45,
+  "inst1_facts_missing_from_original": [
+    "init(object(product,4),value(on,pair(6,1)))."
+  ],
+  "original_extra_init_facts": [],
+  "kd_parsed_rule": [
+    "kd :- holds(object(robot,R),at(pair(X,Y)),T); holds(object(shelf,S),at(pair(X,Y)),T); holds(object(robot,R),carries(S2),T); S != S2."
+  ],
+  "original_position_time_values": [
+    0
+  ],
+  "original_carried_shelf_atoms": 0,
+  "fixed_plan": {
+    "valid": true,
+    "orders_fulfilled": true,
+    "makespan_steps": 13,
+    "individual_actions": 24,
+    "action_counts": {
+      "move": 14,
+      "pickup": 4,
+      "deliver": 4,
+      "putdown": 2
+    },
+    "parallel_steps": 11
+  },
+  "embedded_instance_fixed_plan_valid": true,
+  "minimum_makespan_proven_by_this_audit": false,
+  "attribution": "The action sequence matches the supplied challenge description Figure 2; independent encoding authorship is credited separately."
+}

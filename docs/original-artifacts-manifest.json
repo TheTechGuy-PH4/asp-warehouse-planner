@@ -1,0 +1,232 @@
+{
+  "captured_utc": "2026-12-31T00:44:10.954210+00:00",
+  "source_path": "/mnt/c/Users/Phill/OneDrive/Arizona State University - Master Degree Program/Course Work/Knowledge Representation/Project",
+  "archive_root": "archive/original-project",
+  "files": [
+    {
+      "path": "Actions Pic.jpg",
+      "bytes": 110172,
+      "sha256": "fe633481328c7dc2c403ed3c18fc52fa7ae69a7343c9d2ca396ca04be3fb4dec"
+    },
+    {
+      "path": "CSE579_course-project-report-kit_AAAI/.DS_Store",
+      "bytes": 6148,
+      "sha256": "2a3cfa9846588d5a7a81c76db0a626820ee4fc2a6bf3eaf996dc5f279ec4d8bf"
+    },
+    {
+      "path": "CSE579_course-project-report-kit_AAAI/Common Formatting Errors.docx",
+      "bytes": 27721,
+      "sha256": "ece3994cc888739637b8fc1401457e77cbca318a1d2384fe0769780262c37817"
+    },
+    {
+      "path": "CSE579_course-project-report-kit_AAAI/Common Formatting Errors.pdf",
+      "bytes": 123539,
+      "sha256": "e5a643e136d336ecacddc786027419431190bd278d833f2d684b08d99345f68f"
+    },
+    {
+      "path": "CSE579_course-project-report-kit_AAAI/LaTex/aaai.bst",
+      "bytes": 21725,
+      "sha256": "a61cab2151ba1db5fdc9bd970eaad1259a6a8956426ae50481769a7100078eb3"
+    },
+    {
+      "path": "CSE579_course-project-report-kit_AAAI/LaTex/aaai20.sty",
+      "bytes": 9596,
+      "sha256": "fc238856f49de0bec5fccd0dd7e2e56cc4813405933a347734468005958e68d7"
+    },
+    {
+      "path": "CSE579_course-project-report-kit_AAAI/LaTex/figure1.pdf",
+      "bytes": 992512,
+      "sha256": "d14917a41bc02c89b8fe43e5b53e16a17227e84297ac49447b0f4f3635ed44f9"
+    },
+    {
+      "path": "CSE579_course-project-report-kit_AAAI/LaTex/figure2.pdf",
+      "bytes": 3366202,
+      "sha256": "dc088a99d8e9cee225c7c2923f5841f0717e65e9ead43f058ca69131789936b2"
+    },
+    {
+      "path": "CSE579_course-project-report-kit_AAAI/LaTex/formatting-instructions-latex-2020.pdf",
+      "bytes": 3678784,
+      "sha256": "29c1fd8899447559e5d054929f424ffb0ef3c830638b28b9fbfeae096aed038e"
+    },
+    {
+      "path": "CSE579_course-project-report-kit_AAAI/LaTex/formatting-instructions-latex-2020.tex",
+      "bytes": 52465,
+      "sha256": "6316b8f409c45488b0b698aec40884bbc5e5bc59cbb90f60ce405a18612c6c2f"
+    },
+    {
+      "path": "CSE579_course-project-report-kit_AAAI/aaai_paper-formatting-instructions-word-2020.pdf",
+      "bytes": 275089,
+      "sha256": "307bb33245357d9577c947c0472971ed4d396e4155272a2eccbff03872fb3a7a"
+    },
+    {
+      "path": "CSE579_course-project-report-kit_AAAI/aaai_paper-template_word-2020.docx",
+      "bytes": 75781,
+      "sha256": "846d2783219c53ae510ee09a482a851eedb637a8abeda5910f6d98666754da60"
+    },
+    {
+      "path": "CSE579_course-project-report-kit_AAAI-2-1.zip",
+      "bytes": 8537920,
+      "sha256": "4eb8ef8c155721577fb759a40702e57744c4f301aac3a1a643e3d2f404909cc6"
+    },
+    {
+      "path": "Course Project - Milestone 1.docx",
+      "bytes": 16613,
+      "sha256": "c8a4a37bb7b68f38b24143b1db3f3e11a9301bfd9f1e03dd58963f55cdc33f11"
+    },
+    {
+      "path": "Course Project - Milestone 1.pdf",
+      "bytes": 101338,
+      "sha256": "617cf0bbd7e69d439311edaeed519259818b8024634d4ba43bd48ce962392efc"
+    },
+    {
+      "path": "Course Project Rubric.docx",
+      "bytes": 18894,
+      "sha256": "b8789aa35cb59e6d46eb9f42a5b8a02cb6d7f727b5371251c5a8cc2176c6b051"
+    },
+    {
+      "path": "Course Project Rubric.pdf",
+      "bytes": 124478,
+      "sha256": "93235c5fe170f47a171da6198c2607f5914533dbee8ccae1c8346e741b9a6f25"
+    },
+    {
+      "path": "Effect Axioms.jpg",
+      "bytes": 107806,
+      "sha256": "7b8c9f487901e637b276642f758545e4ef2fb99c5dc5481739ee989da40aef52"
+    },
+    {
+      "path": "Final_Project_ASP_Code.asp",
+      "bytes": 6897,
+      "sha256": "1682844ea78feb78f3f03f18325ec29abd7729da4ff57c82b4aa5e930054c3d5"
+    },
+    {
+      "path": "Hard Constraints Pic.jpg",
+      "bytes": 229823,
+      "sha256": "6f82c391ad097e76f5580a568a818f9647339f5df3e304a1f20fb13d83dde73f"
+    },
+    {
+      "path": "Hard Constraints.txt",
+      "bytes": 2362,
+      "sha256": "190f3e60e6adc4a438063de58a7ed15d9adb68565b34d0bdbc4289ac0a569d6e"
+    },
+    {
+      "path": "Initiate Pics.jpg",
+      "bytes": 259596,
+      "sha256": "2545cc0d054df44b1f10de0e02edad79eb9169810c7c9fc8889604b80575f286"
+    },
+    {
+      "path": "Milestone 1 - Individual Progress Report.docx",
+      "bytes": 32335,
+      "sha256": "5dda4521ffa3827c0d59afa9b1fb99cdc2c4871700993717fe87410cde8153c4"
+    },
+    {
+      "path": "Milestone 1 - Individual Progress Report.pdf",
+      "bytes": 177799,
+      "sha256": "98774073c0d972aa0a96bdca60ab32112526252c34713b8c3f0364d8361b9bad"
+    },
+    {
+      "path": "Milestone 2 - Individual Progress Report.docx",
+      "bytes": 746818,
+      "sha256": "48779ab92c24ceff70f9965d0503bbea07144308dd3c2f794c17b82c3461e59b"
+    },
+    {
+      "path": "Milestone 2 - Individual Project Report.docx",
+      "bytes": 17602,
+      "sha256": "3bce5b0464f21208dedcbe485e02c091ba65aa84c43abcc47a237cab227138ba"
+    },
+    {
+      "path": "Milestone 2 - Individual Project Report.pdf",
+      "bytes": 842796,
+      "sha256": "b58acb601a56c73ad07b462a2c4dbd07f6534070e604c1f7f62bb290796d51f9"
+    },
+    {
+      "path": "__MACOSX/CSE579_course-project-report-kit_AAAI/._.DS_Store",
+      "bytes": 120,
+      "sha256": "2f380f4a3d05a8d90c2106f50da75064e9ce57a598599dc5404f8f69a0223aa9"
+    },
+    {
+      "path": "__MACOSX/CSE579_course-project-report-kit_AAAI/._Common Formatting Errors.docx",
+      "bytes": 515,
+      "sha256": "ff20478e78f156194db86a61afe3f86cce1d5545b33bbc9c2ec5a1c4d9cc5675"
+    },
+    {
+      "path": "__MACOSX/CSE579_course-project-report-kit_AAAI/._Common Formatting Errors.pdf",
+      "bytes": 268,
+      "sha256": "a0486dec70c0308ee8e28a639eaaba1f004d2b9df9238fd0503410714e07a39e"
+    },
+    {
+      "path": "__MACOSX/CSE579_course-project-report-kit_AAAI/._aaai_paper-formatting-instructions-word-2020.pdf",
+      "bytes": 268,
+      "sha256": "cb550e7735b00a6a791310dcfb81377528596c7f2990dee022e360e3edc240de"
+    },
+    {
+      "path": "__MACOSX/CSE579_course-project-report-kit_AAAI/._aaai_paper-template_word-2020.docx",
+      "bytes": 268,
+      "sha256": "af109fef2648789a9843b208c20b3d49409e4bd2a6e3bb6552f69d28b622161d"
+    },
+    {
+      "path": "__MACOSX/CSE579_course-project-report-kit_AAAI/LaTex/._aaai.bst",
+      "bytes": 319,
+      "sha256": "e8b43ac908f8139e52ca67c727d095e8c98cc16842cd653dffd00ee83340a20f"
+    },
+    {
+      "path": "__MACOSX/CSE579_course-project-report-kit_AAAI/LaTex/._aaai20.sty",
+      "bytes": 268,
+      "sha256": "3825243a5e5ca6f0006332ec365ba39209d9525477636e6ed9ad733ea2537a04"
+    },
+    {
+      "path": "__MACOSX/CSE579_course-project-report-kit_AAAI/LaTex/._figure1.pdf",
+      "bytes": 23501,
+      "sha256": "3223f141c5b3ab5b940399ca227033fab381c15dd1a9c373d71cc742066280b1"
+    },
+    {
+      "path": "__MACOSX/CSE579_course-project-report-kit_AAAI/LaTex/._figure2.pdf",
+      "bytes": 41711,
+      "sha256": "e434142667f19e9dda3a1c9248d0a0c4bddea318b902a806d75ea2e51653cf0f"
+    },
+    {
+      "path": "__MACOSX/CSE579_course-project-report-kit_AAAI/LaTex/._formatting-instructions-latex-2020.pdf",
+      "bytes": 268,
+      "sha256": "89d7c621394a47fb4610e22fb54c47c19b645b93e364ad2b64d6751054572f33"
+    },
+    {
+      "path": "__MACOSX/CSE579_course-project-report-kit_AAAI/LaTex/._formatting-instructions-latex-2020.tex",
+      "bytes": 319,
+      "sha256": "c8e58f7e017c9e54b0e410eec3c842f4e6b8fbf6f943aea89aedc186c245abf2"
+    },
+    {
+      "path": "automated-warehouse-scenario-1-1.package.zip",
+      "bytes": 883667,
+      "sha256": "e1d5865fde7403f8ea9b475849a95e3fa61e97cc10851299e0406cc7717e66b2"
+    },
+    {
+      "path": "description.pdf",
+      "bytes": 1307104,
+      "sha256": "f7d003e32e9f0f6380a9faf03daa97090ef46094aa1e6c705e8bf41446629efc"
+    },
+    {
+      "path": "simpleInstances/inst1.asp",
+      "bytes": 1999,
+      "sha256": "0f84e3e252c2f35fb681dd4063538656ec37564d35308373c0182ddbd4e1e25f"
+    },
+    {
+      "path": "simpleInstances/inst2.asp",
+      "bytes": 1773,
+      "sha256": "8a52668273a1992d02e411c547a7baacf09dfc54a4d644ac1762a16c4b8b7ae4"
+    },
+    {
+      "path": "simpleInstances/inst3.asp",
+      "bytes": 1810,
+      "sha256": "341aa4ba7227eb3c06f58c9722880ea3c8e3b2d731e80b3b588d1a0f065009de"
+    },
+    {
+      "path": "simpleInstances/inst4.asp",
+      "bytes": 1819,
+      "sha256": "876a6e9327d493bb248522b7add9a4a7355bc1bc232d7c8d30417f5242436a8d"
+    },
+    {
+      "path": "simpleInstances/inst5.asp",
+      "bytes": 1763,
+      "sha256": "9ddcac9930f7347d1165c3b73ec971a313995374bca12fe31fc93e6f520c1054"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "valid": true,
+  "orders_fulfilled": true,
+  "makespan_steps": 3,
+  "individual_actions": 3,
+  "action_counts": {
+    "pickup": 1,
+    "move": 1,
+    "deliver": 1
+  },
+  "parallel_steps": 0,
+  "frames": [
+    {
+      "step": 0,
+      "robots": [
+        {
+          "id": "robot_a",
+          "x": 1,
+          "y": 1,
+          "shelf": null
+        }
+      ],
+      "shelves": [
+        {
+          "id": "shelf_a",
+          "x": 1,
+          "y": 1
+        }
+      ],
+      "stock": [
+        {
+          "product": "part",
+          "shelf": "shelf_a",
+          "units": 2
+        }
+      ],
+      "remaining": [
+        {
+          "order": "order_z",
+          "product": "part",
+          "units": 2
+        }
+      ],
+      "actions": []
+    },
+    {
+      "step": 1,
+      "robots": [
+        {
+          "id": "robot_a",
+          "x": 1,
+          "y": 1,
+          "shelf": "shelf_a"
+        }
+      ],
+      "shelves": [
+        {
+          "id": "shelf_a",
+          "x": 1,
+          "y": 1
+        }
+      ],
+      "stock": [
+        {
+          "product": "part",
+          "shelf": "shelf_a",
+          "units": 2
+        }
+      ],
+      "remaining": [
+        {
+          "order": "order_z",
+          "product": "part",
+          "units": 2
+        }
+      ],
+      "actions": [
+        "occurs(object(robot,robot_a),pickup,1)."
+      ]
+    },
+    {
+      "step": 2,
+      "robots": [
+        {
+          "id": "robot_a",
+          "x": 2,
+          "y": 1,
+          "shelf": "shelf_a"
+        }
+      ],
+      "shelves": [
+        {
+          "id": "shelf_a",
+          "x": 2,
+          "y": 1
+        }
+      ],
+      "stock": [
+        {
+          "product": "part",
+          "shelf": "shelf_a",
+          "units": 2
+        }
+      ],
+      "remaining": [
+        {
+          "order": "order_z",
+          "product": "part",
+          "units": 2
+        }
+      ],
+      "actions": [
+        "occurs(object(robot,robot_a),move(1,0),2)."
+      ]
+    },
+    {
+      "step": 3,
+      "robots": [
+        {
+          "id": "robot_a",
+          "x": 2,
+          "y": 1,
+          "shelf": "shelf_a"
+        }
+      ],
+      "shelves": [
+        {
+          "id": "shelf_a",
+          "x": 2,
+          "y": 1
+        }
+      ],
+      "stock": [
+        {
+          "product": "part",
+          "shelf": "shelf_a",
+          "units": 0
+        }
+      ],
+      "remaining": [
+        {
+          "order": "order_z",
+          "product": "part",
+          "units": 0
+        }
+      ],
+      "actions": [
+        "occurs(object(robot,robot_a),deliver(order_z,part,2),3)."
+      ]
+    }
+  ]
+}

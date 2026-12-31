@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite this maintained implementation separately from the supplied warehouse benchmark and example."
+title: "ASP Warehouse Planner: audited coursework and independent plan replay"
+type: software
+authors:
+  - family-names: Hogan
+    given-names: Phillip
+version: 0.1.0
+date-released: 2026-12-30
+abstract: "An audited ASP warehouse planning foundation with independent replay. Five-instance benchmark completion remains open. See provenance for supplied material and post-course AI-assisted updates."

@@ -1,0 +1,11 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "required_runtime_packages": {
+    "clingo": "5.8.0",
+    "cffi": "2.1.1",
+    "pycparser": "3.12"
+  },
+  "gpu_required": false,
+  "scope": "Cloud audit execution environment; The MadLab desktop verification is pending."
+}

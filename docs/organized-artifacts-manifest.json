@@ -1,0 +1,84 @@
+{
+  "original_files_preserved_locally": 45,
+  "tracked_original_copies": [
+    {
+      "source": "Final_Project_ASP_Code.asp",
+      "destination": "artifacts/original/Final_Project_ASP_Code.asp",
+      "bytes": 6897,
+      "sha256": "1682844ea78feb78f3f03f18325ec29abd7729da4ff57c82b4aa5e930054c3d5"
+    },
+    {
+      "source": "Hard Constraints.txt",
+      "destination": "artifacts/original/Hard Constraints.txt",
+      "bytes": 2362,
+      "sha256": "190f3e60e6adc4a438063de58a7ed15d9adb68565b34d0bdbc4289ac0a569d6e"
+    },
+    {
+      "source": "Milestone 1 - Individual Progress Report.pdf",
+      "destination": "artifacts/original/Milestone 1 - Individual Progress Report.pdf",
+      "bytes": 177799,
+      "sha256": "98774073c0d972aa0a96bdca60ab32112526252c34713b8c3f0364d8361b9bad"
+    },
+    {
+      "source": "Milestone 2 - Individual Project Report.pdf",
+      "destination": "artifacts/original/Milestone 2 - Individual Project Report.pdf",
+      "bytes": 842796,
+      "sha256": "b58acb601a56c73ad07b462a2c4dbd07f6534070e604c1f7f62bb290796d51f9"
+    },
+    {
+      "source": "Actions Pic.jpg",
+      "destination": "artifacts/original/Actions Pic.jpg",
+      "bytes": 110172,
+      "sha256": "fe633481328c7dc2c403ed3c18fc52fa7ae69a7343c9d2ca396ca04be3fb4dec"
+    },
+    {
+      "source": "Effect Axioms.jpg",
+      "destination": "artifacts/original/Effect Axioms.jpg",
+      "bytes": 107806,
+      "sha256": "7b8c9f487901e637b276642f758545e4ef2fb99c5dc5481739ee989da40aef52"
+    },
+    {
+      "source": "Hard Constraints Pic.jpg",
+      "destination": "artifacts/original/Hard Constraints Pic.jpg",
+      "bytes": 229823,
+      "sha256": "6f82c391ad097e76f5580a568a818f9647339f5df3e304a1f20fb13d83dde73f"
+    },
+    {
+      "source": "Initiate Pics.jpg",
+      "destination": "artifacts/original/Initiate Pics.jpg",
+      "bytes": 259596,
+      "sha256": "2545cc0d054df44b1f10de0e02edad79eb9169810c7c9fc8889604b80575f286"
+    },
+    {
+      "source": "simpleInstances/inst1.asp",
+      "destination": "instances/inst1.asp",
+      "bytes": 1999,
+      "sha256": "0f84e3e252c2f35fb681dd4063538656ec37564d35308373c0182ddbd4e1e25f"
+    },
+    {
+      "source": "simpleInstances/inst2.asp",
+      "destination": "instances/inst2.asp",
+      "bytes": 1773,
+      "sha256": "8a52668273a1992d02e411c547a7baacf09dfc54a4d644ac1762a16c4b8b7ae4"
+    },
+    {
+      "source": "simpleInstances/inst3.asp",
+      "destination": "instances/inst3.asp",
+      "bytes": 1810,
+      "sha256": "341aa4ba7227eb3c06f58c9722880ea3c8e3b2d731e80b3b588d1a0f065009de"
+    },
+    {
+      "source": "simpleInstances/inst4.asp",
+      "destination": "instances/inst4.asp",
+      "bytes": 1819,
+      "sha256": "876a6e9327d493bb248522b7add9a4a7355bc1bc232d7c8d30417f5242436a8d"
+    },
+    {
+      "source": "simpleInstances/inst5.asp",
+      "destination": "instances/inst5.asp",
+      "bytes": 1763,
+      "sha256": "9ddcac9930f7347d1165c3b73ec971a313995374bca12fe31fc93e6f520c1054"
+    }
+  ],
+  "derived_plan": "artifacts/original/fixed-example-plan.asp"
+}

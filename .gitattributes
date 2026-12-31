@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.jpg binary
+*.zip binary
+artifacts/original/** -text -whitespace
+instances/inst[1-5].asp -text -whitespace

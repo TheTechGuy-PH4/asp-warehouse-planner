@@ -1,0 +1,13 @@
+{
+  "conflicting_target_preserved": true,
+  "conflict_preflight_no_partial_copy": true,
+  "changed_original_rejected": true,
+  "clean_install_passed": true,
+  "identical_reinstall_passed": true,
+  "installed_package_35_tests_passed": true,
+  "installed_frozen_evidence_check_passed": true,
+  "installed_original_hash_check_passed": true,
+  "installed_compileall_passed": true,
+  "clean_clone_without_archive_audit_passed": true,
+  "git_staged_whitespace_check_passed": true
+}

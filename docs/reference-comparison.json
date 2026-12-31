@@ -1,0 +1,9 @@
+{
+  "source": "Supplied description.pdf, Figure 2 complete action listing",
+  "source_pdf_sha256": "f7d003e32e9f0f6380a9faf03daa97090ef46094aa1e6c705e8bf41446629efc",
+  "method": "Extract PDF text with pdftotext -layout; parse the 24 line-leading occurs facts in Figure 2 and compare normalized sorted Action objects.",
+  "example_actions": 24,
+  "saved_actions": 24,
+  "normalized_actions_identical": true,
+  "minimum_makespan_proven_by_comparison": false
+}

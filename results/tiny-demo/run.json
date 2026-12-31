@@ -1,0 +1,246 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "clingo": "5.8.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "recorded_utc": "2026-12-31T05:03:02.300692+00:00",
+    "git_commit": null,
+    "git_status": null,
+    "source_sha256": {
+      "__init__.py": "ab16c6d363e9d2d58c0cd7613a29310c436bbc48f05486fb80c54937418b8a1f",
+      "cli.py": "dbb800b2050266c93dc905228c49034360c496580f253d289e90ba0d9a808b73",
+      "domain.py": "47f963872ca800ace489e5547dd0c83a45aafb5df79c03175bc233307dbf405e",
+      "encodings/warehouse.lp": "9e5bd6c1515a0cba1d532b3bf54387aad078d3573f5ac1e57101a076e47c4583",
+      "replay.py": "554d44ee0bb256957b3251565ef1b42a51b1df6865dc7e7b2e24b0f8af0d0db8",
+      "solver.py": "44f41353677ad309dbc400118411f8977486e217fac57d338e2b6e9df0457595",
+      "visualize.py": "e3b26f95b3460dd9e605bd101ccc8f9d7a8c423f690e78773c04742276f5ad1a",
+      "worker.py": "3da5f75dd840c249c6d862c148d89cc2c606317d97408ce1a854b8d108a0155a"
+    }
+  },
+  "instance": "tiny-demo.asp",
+  "input_sha256": "410393f17b42f9b8309edb213560da154a376404ce6009db50651c3c7f6201bb",
+  "status": "SAT",
+  "minimum_makespan_proven": true,
+  "claim_scope": "This exact finite, fully observed warehouse model and supplied instance only.",
+  "canonical_input_sha256": "44ace169cfc2a241e404ed8c043a56331e85afb2d675334c991f81f630d5b693",
+  "max_horizon": 4,
+  "fixed_horizon": null,
+  "timeout_per_attempt_seconds": 10.0,
+  "python": "3.12.16",
+  "attempts": [
+    {
+      "status": "UNSAT",
+      "horizon": 0,
+      "ground_seconds": 0.005654778000007354,
+      "solve_seconds": 0.0002565070000173364,
+      "actions": [],
+      "clingo": "5.8.0",
+      "messages": [],
+      "wall_seconds": 0.122271373999979
+    },
+    {
+      "status": "UNSAT",
+      "horizon": 1,
+      "ground_seconds": 0.005597140999952899,
+      "solve_seconds": 0.0004342849999829923,
+      "actions": [],
+      "clingo": "5.8.0",
+      "messages": [],
+      "wall_seconds": 0.13471468900002037
+    },
+    {
+      "status": "UNSAT",
+      "horizon": 2,
+      "ground_seconds": 0.004163849999940794,
+      "solve_seconds": 0.0004903290000584093,
+      "actions": [],
+      "clingo": "5.8.0",
+      "messages": [],
+      "wall_seconds": 0.10208439799998814
+    },
+    {
+      "status": "SAT",
+      "horizon": 3,
+      "ground_seconds": 0.0035199379999539815,
+      "solve_seconds": 0.0009632030000830127,
+      "actions": [
+        "occurs(object(robot,robot_a),deliver(order_z,part,2),3).",
+        "occurs(object(robot,robot_a),move(1,0),2).",
+        "occurs(object(robot,robot_a),pickup,1)."
+      ],
+      "clingo": "5.8.0",
+      "messages": [],
+      "wall_seconds": 0.11024984799996673,
+      "validation": {
+        "valid": true,
+        "orders_fulfilled": true,
+        "makespan_steps": 3,
+        "individual_actions": 3,
+        "action_counts": {
+          "pickup": 1,
+          "move": 1,
+          "deliver": 1
+        },
+        "parallel_steps": 0
+      }
+    }
+  ],
+  "actions": [
+    "occurs(object(robot,robot_a),deliver(order_z,part,2),3).",
+    "occurs(object(robot,robot_a),move(1,0),2).",
+    "occurs(object(robot,robot_a),pickup,1)."
+  ],
+  "replay": {
+    "valid": true,
+    "orders_fulfilled": true,
+    "makespan_steps": 3,
+    "individual_actions": 3,
+    "action_counts": {
+      "pickup": 1,
+      "move": 1,
+      "deliver": 1
+    },
+    "parallel_steps": 0,
+    "frames": [
+      {
+        "step": 0,
+        "robots": [
+          {
+            "id": "robot_a",
+            "x": 1,
+            "y": 1,
+            "shelf": null
+          }
+        ],
+        "shelves": [
+          {
+            "id": "shelf_a",
+            "x": 1,
+            "y": 1
+          }
+        ],
+        "stock": [
+          {
+            "product": "part",
+            "shelf": "shelf_a",
+            "units": 2
+          }
+        ],
+        "remaining": [
+          {
+            "order": "order_z",
+            "product": "part",
+            "units": 2
+          }
+        ],
+        "actions": []
+      },
+      {
+        "step": 1,
+        "robots": [
+          {
+            "id": "robot_a",
+            "x": 1,
+            "y": 1,
+            "shelf": "shelf_a"
+          }
+        ],
+        "shelves": [
+          {
+            "id": "shelf_a",
+            "x": 1,
+            "y": 1
+          }
+        ],
+        "stock": [
+          {
+            "product": "part",
+            "shelf": "shelf_a",
+            "units": 2
+          }
+        ],
+        "remaining": [
+          {
+            "order": "order_z",
+            "product": "part",
+            "units": 2
+          }
+        ],
+        "actions": [
+          "occurs(object(robot,robot_a),pickup,1)."
+        ]
+      },
+      {
+        "step": 2,
+        "robots": [
+          {
+            "id": "robot_a",
+            "x": 2,
+            "y": 1,
+            "shelf": "shelf_a"
+          }
+        ],
+        "shelves": [
+          {
+            "id": "shelf_a",
+            "x": 2,
+            "y": 1
+          }
+        ],
+        "stock": [
+          {
+            "product": "part",
+            "shelf": "shelf_a",
+            "units": 2
+          }
+        ],
+        "remaining": [
+          {
+            "order": "order_z",
+            "product": "part",
+            "units": 2
+          }
+        ],
+        "actions": [
+          "occurs(object(robot,robot_a),move(1,0),2)."
+        ]
+      },
+      {
+        "step": 3,
+        "robots": [
+          {
+            "id": "robot_a",
+            "x": 2,
+            "y": 1,
+            "shelf": "shelf_a"
+          }
+        ],
+        "shelves": [
+          {
+            "id": "shelf_a",
+            "x": 2,
+            "y": 1
+          }
+        ],
+        "stock": [
+          {
+            "product": "part",
+            "shelf": "shelf_a",
+            "units": 0
+          }
+        ],
+        "remaining": [
+          {
+            "order": "order_z",
+            "product": "part",
+            "units": 0
+          }
+        ],
+        "actions": [
+          "occurs(object(robot,robot_a),deliver(order_z,part,2),3)."
+        ]
+      }
+    ]
+  }
+}

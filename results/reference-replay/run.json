@@ -1,0 +1,39 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "clingo": "5.8.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "recorded_utc": "2026-12-31T05:03:02.806841+00:00",
+    "git_commit": null,
+    "git_status": null,
+    "source_sha256": {
+      "__init__.py": "ab16c6d363e9d2d58c0cd7613a29310c436bbc48f05486fb80c54937418b8a1f",
+      "cli.py": "dbb800b2050266c93dc905228c49034360c496580f253d289e90ba0d9a808b73",
+      "domain.py": "47f963872ca800ace489e5547dd0c83a45aafb5df79c03175bc233307dbf405e",
+      "encodings/warehouse.lp": "9e5bd6c1515a0cba1d532b3bf54387aad078d3573f5ac1e57101a076e47c4583",
+      "replay.py": "554d44ee0bb256957b3251565ef1b42a51b1df6865dc7e7b2e24b0f8af0d0db8",
+      "solver.py": "44f41353677ad309dbc400118411f8977486e217fac57d338e2b6e9df0457595",
+      "visualize.py": "e3b26f95b3460dd9e605bd101ccc8f9d7a8c423f690e78773c04742276f5ad1a",
+      "worker.py": "3da5f75dd840c249c6d862c148d89cc2c606317d97408ce1a854b8d108a0155a"
+    }
+  },
+  "instance": "inst1.asp",
+  "input_sha256": "0f84e3e252c2f35fb681dd4063538656ec37564d35308373c0182ddbd4e1e25f",
+  "status": "VALID",
+  "minimum_makespan_proven": false,
+  "plan_sha256": "4941d72e3d87552efa0856ceb0aa5bfe4337cc372d37ed82514d9d16da503eea",
+  "validation": {
+    "valid": true,
+    "orders_fulfilled": true,
+    "makespan_steps": 13,
+    "individual_actions": 24,
+    "action_counts": {
+      "move": 14,
+      "pickup": 4,
+      "deliver": 4,
+      "putdown": 2
+    },
+    "parallel_steps": 11
+  }
+}
