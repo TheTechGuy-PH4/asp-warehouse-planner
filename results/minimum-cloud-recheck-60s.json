@@ -1,0 +1,686 @@
+{
+  "purpose": "Fresh solves for every recorded shorter horizon, plus fixed-plan ASP checks of all five saved minimum schedules.",
+  "environment": {
+    "python": "3.12.16",
+    "clingo": "5.8.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "recorded_utc": "2026-12-31T05:50:59.598445+00:00",
+    "git_commit": null,
+    "git_status": null,
+    "source_sha256": {
+      "__init__.py": "ab16c6d363e9d2d58c0cd7613a29310c436bbc48f05486fb80c54937418b8a1f",
+      "cli.py": "dbb800b2050266c93dc905228c49034360c496580f253d289e90ba0d9a808b73",
+      "domain.py": "47f963872ca800ace489e5547dd0c83a45aafb5df79c03175bc233307dbf405e",
+      "encodings/warehouse.lp": "9e5bd6c1515a0cba1d532b3bf54387aad078d3573f5ac1e57101a076e47c4583",
+      "replay.py": "554d44ee0bb256957b3251565ef1b42a51b1df6865dc7e7b2e24b0f8af0d0db8",
+      "solver.py": "44f41353677ad309dbc400118411f8977486e217fac57d338e2b6e9df0457595",
+      "visualize.py": "e3b26f95b3460dd9e605bd101ccc8f9d7a8c423f690e78773c04742276f5ad1a",
+      "worker.py": "3da5f75dd840c249c6d862c148d89cc2c606317d97408ce1a854b8d108a0155a"
+    }
+  },
+  "recheck_script_sha256": "f348256dd9fb9d011ae23af65759a73a2b56ccf37ab5275de53905bb4247cdc6",
+  "timeout_per_attempt_seconds": 60.0,
+  "status": "INCOMPLETE",
+  "instances": [
+    {
+      "instance": "inst1.asp",
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "horizon": 0,
+          "ground_seconds": 0.003865611000037461,
+          "solve_seconds": 0.0002457810001033067,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.13325321299998905
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 1,
+          "ground_seconds": 0.008119378000174038,
+          "solve_seconds": 0.0018521339998187614,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.18198791800000436
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 2,
+          "ground_seconds": 0.0029765799999950104,
+          "solve_seconds": 0.00028311699998084805,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.18983253100009279
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 3,
+          "ground_seconds": 0.010990230000061274,
+          "solve_seconds": 0.001595837999957439,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.20881652499997472
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 4,
+          "ground_seconds": 0.033843984999975874,
+          "solve_seconds": 0.024434169999949518,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.21593181399998684
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 5,
+          "ground_seconds": 0.041064593999863064,
+          "solve_seconds": 0.021881819000100222,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.22258591600007094
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 6,
+          "ground_seconds": 0.05016037900008996,
+          "solve_seconds": 0.13306105400010892,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.30948463300001094
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 7,
+          "ground_seconds": 0.2071827449999546,
+          "solve_seconds": 0.17840833299987935,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.6204077899999447
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 8,
+          "ground_seconds": 0.21459977399990748,
+          "solve_seconds": 0.8969530379999924,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 1.2634774210000614
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 9,
+          "ground_seconds": 0.43280131799997434,
+          "solve_seconds": 2.5141558830000577,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 3.19028250700012
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 10,
+          "ground_seconds": 0.5303793940001924,
+          "solve_seconds": 8.278241625999954,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 8.987125527999979
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 11,
+          "ground_seconds": 0.657293399000082,
+          "solve_seconds": 21.052039937000018,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 21.824434081000163
+        },
+        {
+          "status": "TIMEOUT",
+          "horizon": 12,
+          "wall_seconds": 60.06683064399999,
+          "timeout_seconds": 60.0
+        }
+      ],
+      "complete": false
+    },
+    {
+      "instance": "inst2.asp",
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "horizon": 0,
+          "ground_seconds": 0.0031303220000609144,
+          "solve_seconds": 0.0002485649999925954,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.11447931099996822
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 1,
+          "ground_seconds": 0.0032877000001008128,
+          "solve_seconds": 0.00023416299995915324,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.10344911200013485
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 2,
+          "ground_seconds": 0.005421286999990116,
+          "solve_seconds": 0.00028011300014441076,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.11267442400003347
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 3,
+          "ground_seconds": 0.006320675999859304,
+          "solve_seconds": 0.0005569600000399078,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.10135127199987437
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 4,
+          "ground_seconds": 0.012038590999964072,
+          "solve_seconds": 0.00815565399989282,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.18664689199999884
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 5,
+          "ground_seconds": 0.023460523000039757,
+          "solve_seconds": 0.013311040999951729,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.1617460929999197
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 6,
+          "ground_seconds": 0.04250268800001322,
+          "solve_seconds": 0.05093058399984329,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.22673878899990996
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 7,
+          "ground_seconds": 0.07879118700020626,
+          "solve_seconds": 0.10641394899994339,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.35631376299988915
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 8,
+          "ground_seconds": 0.08902106000005006,
+          "solve_seconds": 0.37371319800013225,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.6447966880000422
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 9,
+          "ground_seconds": 0.19281183299995064,
+          "solve_seconds": 1.3767228510000677,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 1.686575214000186
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 10,
+          "ground_seconds": 0.2641154350001216,
+          "solve_seconds": 4.55248187899997,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 4.955555058999835
+        },
+        {
+          "status": "SAT",
+          "horizon": 11,
+          "ground_seconds": 0.4005561739998029,
+          "solve_seconds": 0.12648332100002335,
+          "actions": [
+            "occurs(object(robot,1),deliver(1,3,2),11).",
+            "occurs(object(robot,1),move(-1,0),1).",
+            "occurs(object(robot,1),move(-1,0),7).",
+            "occurs(object(robot,1),move(-1,0),8).",
+            "occurs(object(robot,1),move(-1,0),9).",
+            "occurs(object(robot,1),move(0,-1),10).",
+            "occurs(object(robot,1),move(0,-1),2).",
+            "occurs(object(robot,1),move(0,1),5).",
+            "occurs(object(robot,1),move(0,1),6).",
+            "occurs(object(robot,1),move(1,0),4).",
+            "occurs(object(robot,1),pickup,3).",
+            "occurs(object(robot,2),deliver(1,1,1),4).",
+            "occurs(object(robot,2),deliver(2,2,1),11).",
+            "occurs(object(robot,2),move(-1,0),3).",
+            "occurs(object(robot,2),move(0,-1),10).",
+            "occurs(object(robot,2),move(0,-1),5).",
+            "occurs(object(robot,2),move(0,1),1).",
+            "occurs(object(robot,2),move(1,0),7).",
+            "occurs(object(robot,2),move(1,0),9).",
+            "occurs(object(robot,2),pickup,2).",
+            "occurs(object(robot,2),pickup,8).",
+            "occurs(object(robot,2),putdown,6)."
+          ],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.645707990000119,
+          "validation": {
+            "valid": true,
+            "orders_fulfilled": true,
+            "makespan_steps": 11,
+            "individual_actions": 22,
+            "action_counts": {
+              "move": 15,
+              "pickup": 3,
+              "deliver": 3,
+              "putdown": 1
+            },
+            "parallel_steps": 11
+          },
+          "fixed_saved_plan": true
+        }
+      ],
+      "complete": true
+    },
+    {
+      "instance": "inst3.asp",
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "horizon": 0,
+          "ground_seconds": 0.0031160710000222025,
+          "solve_seconds": 0.00025363300005665224,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.12856672800012348
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 1,
+          "ground_seconds": 0.002992154000139635,
+          "solve_seconds": 0.000299010999924576,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.12738055899990286
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 2,
+          "ground_seconds": 0.005672137000146904,
+          "solve_seconds": 0.0006244520000109333,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.11335484000005636
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 3,
+          "ground_seconds": 0.009566252000013264,
+          "solve_seconds": 0.007714188000136346,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.15767501600021205
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 4,
+          "ground_seconds": 0.032586439000169776,
+          "solve_seconds": 0.04233365400000366,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.3594967409999299
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 5,
+          "ground_seconds": 0.041734509999969305,
+          "solve_seconds": 0.03198211800008721,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.20858590399984678
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 6,
+          "ground_seconds": 0.07249891099991146,
+          "solve_seconds": 0.1591049840001233,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.39127603299994007
+        },
+        {
+          "status": "SAT",
+          "horizon": 7,
+          "ground_seconds": 0.09565499399991495,
+          "solve_seconds": 0.016169253000043682,
+          "actions": [
+            "occurs(object(robot,1),deliver(1,2,1),7).",
+            "occurs(object(robot,1),move(-1,0),1).",
+            "occurs(object(robot,1),move(-1,0),2).",
+            "occurs(object(robot,1),move(0,-1),3).",
+            "occurs(object(robot,1),move(0,-1),6).",
+            "occurs(object(robot,1),move(1,0),5).",
+            "occurs(object(robot,1),pickup,4).",
+            "occurs(object(robot,2),deliver(2,4,1),5).",
+            "occurs(object(robot,2),move(0,-1),4).",
+            "occurs(object(robot,2),move(1,0),1).",
+            "occurs(object(robot,2),move(1,0),6).",
+            "occurs(object(robot,2),pickup,3)."
+          ],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.31991287000005286,
+          "validation": {
+            "valid": true,
+            "orders_fulfilled": true,
+            "makespan_steps": 7,
+            "individual_actions": 12,
+            "action_counts": {
+              "move": 8,
+              "pickup": 2,
+              "deliver": 2
+            },
+            "parallel_steps": 5
+          },
+          "fixed_saved_plan": true
+        }
+      ],
+      "complete": true
+    },
+    {
+      "instance": "inst4.asp",
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "horizon": 0,
+          "ground_seconds": 0.010816118000093411,
+          "solve_seconds": 0.0011868999999933294,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.2632719759999418
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 1,
+          "ground_seconds": 0.0037097269998866977,
+          "solve_seconds": 0.00028655200003413484,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.1956081069999982
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 2,
+          "ground_seconds": 0.007122896999817385,
+          "solve_seconds": 0.0003090960001372878,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.15937880899991796
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 3,
+          "ground_seconds": 0.006322037000018099,
+          "solve_seconds": 0.0016436899998097942,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.16172585499998604
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 4,
+          "ground_seconds": 0.03043422899986581,
+          "solve_seconds": 0.01849546400012514,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.2855247380000492
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 5,
+          "ground_seconds": 0.023067160999971748,
+          "solve_seconds": 0.03208742899983008,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.2668051650000507
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 6,
+          "ground_seconds": 0.04420094500005689,
+          "solve_seconds": 0.054726404000120965,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.2078337709999687
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 7,
+          "ground_seconds": 0.12045918800004074,
+          "solve_seconds": 0.20926042399992184,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.477187732999937
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 8,
+          "ground_seconds": 0.15845108899998195,
+          "solve_seconds": 1.188583982999944,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 1.5026847999999973
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 9,
+          "ground_seconds": 0.27035353900009795,
+          "solve_seconds": 5.896966328999952,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 6.303422616000034
+        },
+        {
+          "status": "SAT",
+          "horizon": 10,
+          "ground_seconds": 0.3117348430000675,
+          "solve_seconds": 0.0892433029998756,
+          "actions": [
+            "occurs(object(robot,1),deliver(2,2,1),9).",
+            "occurs(object(robot,1),deliver(3,2,2),10).",
+            "occurs(object(robot,1),move(-1,0),2).",
+            "occurs(object(robot,1),move(-1,0),3).",
+            "occurs(object(robot,1),move(0,-1),4).",
+            "occurs(object(robot,1),move(0,-1),6).",
+            "occurs(object(robot,1),move(1,0),7).",
+            "occurs(object(robot,1),pickup,5).",
+            "occurs(object(robot,2),deliver(1,1,1),10).",
+            "occurs(object(robot,2),move(-1,0),3).",
+            "occurs(object(robot,2),move(-1,0),9).",
+            "occurs(object(robot,2),move(0,-1),1).",
+            "occurs(object(robot,2),move(0,1),5).",
+            "occurs(object(robot,2),move(0,1),7).",
+            "occurs(object(robot,2),move(1,0),6).",
+            "occurs(object(robot,2),pickup,2).",
+            "occurs(object(robot,2),pickup,8).",
+            "occurs(object(robot,2),putdown,4)."
+          ],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.5190928449999319,
+          "validation": {
+            "valid": true,
+            "orders_fulfilled": true,
+            "makespan_steps": 10,
+            "individual_actions": 18,
+            "action_counts": {
+              "move": 11,
+              "pickup": 3,
+              "putdown": 1,
+              "deliver": 3
+            },
+            "parallel_steps": 8
+          },
+          "fixed_saved_plan": true
+        }
+      ],
+      "complete": true
+    },
+    {
+      "instance": "inst5.asp",
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "horizon": 0,
+          "ground_seconds": 0.011203012999885686,
+          "solve_seconds": 0.00043608800001493364,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.11526291599989236
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 1,
+          "ground_seconds": 0.0026333129999329685,
+          "solve_seconds": 0.0002577990001100261,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.09720614200000455
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 2,
+          "ground_seconds": 0.0038160280000738567,
+          "solve_seconds": 0.0002688649999527115,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.13893072600012601
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 3,
+          "ground_seconds": 0.005697375999943688,
+          "solve_seconds": 0.0016273450000880985,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.11471368699994855
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 4,
+          "ground_seconds": 0.010763128999997207,
+          "solve_seconds": 0.006117229999972551,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.11602302400001463
+        },
+        {
+          "status": "UNSAT",
+          "horizon": 5,
+          "ground_seconds": 0.020177955000008296,
+          "solve_seconds": 0.01807087399993179,
+          "actions": [],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.1397550990000127
+        },
+        {
+          "status": "SAT",
+          "horizon": 6,
+          "ground_seconds": 0.09951542699991478,
+          "solve_seconds": 0.008907610000051136,
+          "actions": [
+            "occurs(object(robot,1),deliver(1,1,1),6).",
+            "occurs(object(robot,1),move(-1,0),1).",
+            "occurs(object(robot,1),move(-1,0),2).",
+            "occurs(object(robot,1),move(-1,0),5).",
+            "occurs(object(robot,1),pickup,3).",
+            "occurs(object(robot,2),deliver(1,3,4),4).",
+            "occurs(object(robot,2),move(-1,0),1).",
+            "occurs(object(robot,2),move(0,-1),5).",
+            "occurs(object(robot,2),move(0,1),3).",
+            "occurs(object(robot,2),pickup,2).",
+            "occurs(object(robot,2),putdown,6)."
+          ],
+          "clingo": "5.8.0",
+          "messages": [],
+          "wall_seconds": 0.23701313399988067,
+          "validation": {
+            "valid": true,
+            "orders_fulfilled": true,
+            "makespan_steps": 6,
+            "individual_actions": 11,
+            "action_counts": {
+              "move": 6,
+              "pickup": 2,
+              "deliver": 2,
+              "putdown": 1
+            },
+            "parallel_steps": 5
+          },
+          "fixed_saved_plan": true
+        }
+      ],
+      "complete": true
+    }
+  ],
+  "standalone_unsat_certificates": false
+}

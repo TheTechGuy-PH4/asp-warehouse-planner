@@ -17,3 +17,9 @@ Original files are never silently replaced by revised source or outputs.
 | R11 | No recorded runtime/source inventory | Pinned clingo, source hashes, tests and CI definition | Makes later experiments traceable. |
 
 Changing many mechanisms together prevents attribution of a performance difference to one change. Do not compare the original fixed schedule's runtime with fresh search runtime as if they were equivalent experiments. Keep old reports as historical records and add later results with new run directories.
+
+## Completed minimum-makespan study
+
+The initial maintained run found five feasible schedules at horizon 13. Subsequent ascending-horizon search with the **same package-source hashes and unchanged instances** found minimum horizons 13, 11, 7, 10 and 6. The corresponding selected plans contain 24, 22, 12, 18 and 11 individual robot actions. All shorter recorded horizons are UNSAT, and all selected plans replay independently.
+
+The shorter schedules are measured against the corresponding maintained fixed-horizon plans, not against a different model trained during the course. This is a change in search protocol, not neural training, a new warehouse problem or a claim that fewer individual actions were optimized. The historical reports remain unedited and retain their original audit corrections.

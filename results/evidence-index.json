@@ -2,6 +2,11 @@
   "schema_version": 1,
   "files": [
     {
+      "path": "docs/minimum-study-summary.csv",
+      "sha256": "244613c143a073a37e15b6ce7f1af5bec6c6e24f2b0b710362f7aea7d44deec9",
+      "bytes": 827
+    },
+    {
       "path": "docs/organized-artifacts-manifest.json",
       "sha256": "787fb77d5950919803d1e9e2d53d4b524b6bd85dcec0af76e0dad2c446dcff59",
       "bytes": 3045
@@ -175,6 +180,171 @@
       "path": "results/generated-inst5/trace.json",
       "sha256": "1bd014ae3e1f9e80e4b740b4a14b9077ed7d4960d3998b05d601400dabe8e2b7",
       "bytes": 21966
+    },
+    {
+      "path": "results/minimum-cloud-recheck-60s.json",
+      "sha256": "95a1f52e040dbb62b86e46a223f71a6ed89e9cc8e759a20326b846a834fadddc",
+      "bytes": 21787
+    },
+    {
+      "path": "results/minimum-cloud-recheck.json",
+      "sha256": "9f2b2eb0a584c97a59c27c15ff2826baa0f4847d31943c63ade1929642e2e448",
+      "bytes": 23891
+    },
+    {
+      "path": "results/minimum-index.json",
+      "sha256": "ddd0536d93e59a164ce6a5a6ffdee3bc004985995482f201ecfd48bc8ee9d34e",
+      "bytes": 6960
+    },
+    {
+      "path": "results/minimum-study-inst1-60s/final.svg",
+      "sha256": "21227a037c7842120694af7f8e8e6066c712fbe29849d2f8b55df620369664fc",
+      "bytes": 2527
+    },
+    {
+      "path": "results/minimum-study-inst1-60s/initial.svg",
+      "sha256": "0d5aa67ad65033906e2851017e31226f35abc0aae0b2d7f71eb7df9f684481a4",
+      "bytes": 2536
+    },
+    {
+      "path": "results/minimum-study-inst1-60s/plan.asp",
+      "sha256": "71c3498fb63f5b885bae86ec36cdd26366ec4247f5464f0f0242797ad9a4574a",
+      "bytes": 907
+    },
+    {
+      "path": "results/minimum-study-inst1-60s/replay.html",
+      "sha256": "54a2df10eb5c6a6eaa425c05832545c97fd0bc52cf12a9557d2b52269b3de84b",
+      "bytes": 15536
+    },
+    {
+      "path": "results/minimum-study-inst1-60s/run.json",
+      "sha256": "d0208eeba14b92eadb90572e457f94d9f4807f95e63d11f607f253eb20317a2c",
+      "bytes": 35206
+    },
+    {
+      "path": "results/minimum-study-inst1-60s/trace.json",
+      "sha256": "1489cfb1011c81946f51e5e0628b42d158d6988f9d092835c368edeca8693f61",
+      "bytes": 24587
+    },
+    {
+      "path": "results/minimum-study-inst2-60s/final.svg",
+      "sha256": "944a16e63c0250219a3def349fa8cb1f7bfb4795494e37b28b1606f3b5907af5",
+      "bytes": 2403
+    },
+    {
+      "path": "results/minimum-study-inst2-60s/initial.svg",
+      "sha256": "29e6064fd77d01d4f557efac83235b01c63efba205ee202f7fdd564274e0f90e",
+      "bytes": 2412
+    },
+    {
+      "path": "results/minimum-study-inst2-60s/plan.asp",
+      "sha256": "4b56ab0ad3565752096cca02e9486d5d091b5dad4c0e2813b5e316f0a264da8e",
+      "bytes": 831
+    },
+    {
+      "path": "results/minimum-study-inst2-60s/replay.html",
+      "sha256": "4eb40f35614f6a863cafa4e96f7da5bf9b2c17fe744395524429d8576465a392",
+      "bytes": 12049
+    },
+    {
+      "path": "results/minimum-study-inst2-60s/run.json",
+      "sha256": "9487f035a0973144347ddc6c91de493af7af40d261dfdf9c115c87a5845e51ac",
+      "bytes": 25984
+    },
+    {
+      "path": "results/minimum-study-inst2-60s/trace.json",
+      "sha256": "816bee39c5bd2b0ec10424e3ca95a9cc103e19dc232d5c5b78436a46527df709",
+      "bytes": 16936
+    },
+    {
+      "path": "results/minimum-study-inst3-60s/final.svg",
+      "sha256": "47884f9b7c3b50f5ec94b6558e0c61e54acf56828613bbad18b5baddbc057265",
+      "bytes": 2476
+    },
+    {
+      "path": "results/minimum-study-inst3-60s/initial.svg",
+      "sha256": "7945c7cd2deb73f970783b361f503544bedcad00ee4d6f81a24f180c7d200ca9",
+      "bytes": 2484
+    },
+    {
+      "path": "results/minimum-study-inst3-60s/plan.asp",
+      "sha256": "ef79d2ef33f92e765efe03d6281247ee1c53050f97f1c38276d6f1f51ce33596",
+      "bytes": 453
+    },
+    {
+      "path": "results/minimum-study-inst3-60s/replay.html",
+      "sha256": "878fa642eb3d5b4dcdfc6a874b776c4eef0ffcfa6d2c698285d3f73e098f0a02",
+      "bytes": 9889
+    },
+    {
+      "path": "results/minimum-study-inst3-60s/run.json",
+      "sha256": "6e6009bbff4a4d05314c742585ffdb8a2b9b6b87b2eae2ef2614251fd3298584",
+      "bytes": 19161
+    },
+    {
+      "path": "results/minimum-study-inst3-60s/trace.json",
+      "sha256": "75985e2b4ed268ef1a1f8d74ba1d4fc6a516fdee9a49373de4e2f288bbee779b",
+      "bytes": 12569
+    },
+    {
+      "path": "results/minimum-study-inst4-60s/final.svg",
+      "sha256": "2cee323a754c9a5bdc0d5a8a9b27f67044ad70d51f724ca9750a25ab29e368ee",
+      "bytes": 2527
+    },
+    {
+      "path": "results/minimum-study-inst4-60s/initial.svg",
+      "sha256": "0d5aa67ad65033906e2851017e31226f35abc0aae0b2d7f71eb7df9f684481a4",
+      "bytes": 2536
+    },
+    {
+      "path": "results/minimum-study-inst4-60s/plan.asp",
+      "sha256": "deb52897e567072c0f4d2af4df19d4f7dfbf6469edbb6979a5a81884c807b467",
+      "bytes": 679
+    },
+    {
+      "path": "results/minimum-study-inst4-60s/replay.html",
+      "sha256": "9986199ed16691655f2fb90c3c2631d30080140f41d144f7dc3c4cfe664fcfc6",
+      "bytes": 11150
+    },
+    {
+      "path": "results/minimum-study-inst4-60s/run.json",
+      "sha256": "00449fdedf254fb6688e6cd49927b1dcfe7b0418475027107f9d3e89d214cd25",
+      "bytes": 23597
+    },
+    {
+      "path": "results/minimum-study-inst4-60s/trace.json",
+      "sha256": "35f61c2a47b7f01c3d2f459c6ef153e11c5cdccc394289a772074fd8f7e2f653",
+      "bytes": 15275
+    },
+    {
+      "path": "results/minimum-study-inst5-60s/final.svg",
+      "sha256": "fc68481069dbaab03905e39dd8f44e5fd7a5c7db30d1e5f3c843a4b3b477bcbf",
+      "bytes": 2477
+    },
+    {
+      "path": "results/minimum-study-inst5-60s/initial.svg",
+      "sha256": "2497bd9d119968ba8124914431b8c01b43ab349ffd010ca89ed9393dce0243ca",
+      "bytes": 2483
+    },
+    {
+      "path": "results/minimum-study-inst5-60s/plan.asp",
+      "sha256": "59e9cac503f409760b7bf4b9f65191d5367e0e00f4e433ae1985c39c06713518",
+      "bytes": 414
+    },
+    {
+      "path": "results/minimum-study-inst5-60s/replay.html",
+      "sha256": "bcfb650d143f23c57883771d33f6a36be5b4583bf84d06af0c18e9917cfb0dd2",
+      "bytes": 9215
+    },
+    {
+      "path": "results/minimum-study-inst5-60s/run.json",
+      "sha256": "c2463fcdf896ba931d370c80d5d320066f0c00b8ef1b7cd6c25c23a50d5a04fc",
+      "bytes": 17222
+    },
+    {
+      "path": "results/minimum-study-inst5-60s/trace.json",
+      "sha256": "9f6c9336c6086d48d6b5ba1f1a7ae73d2abc0480de01c72fc64dd6cb70c2e946",
+      "bytes": 11065
     },
     {
       "path": "results/reference-asp-check.json",

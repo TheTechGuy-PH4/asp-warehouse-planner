@@ -1,24 +1,46 @@
-# Next study: can any warehouse finish in fewer than 13 steps?
+# Minimum-makespan study: protocol and completed desktop results
 
-All five supplied instances now have independently checked plans ending at step 13. That gives a known feasible upper bound, not a shortest-plan result. No code changes are required to test shorter schedules.
+The question is how soon every order can be fulfilled, with robots allowed to act in parallel. The largest action time is the makespan. A selected plan's total number of moves, pickups, deliveries and putdowns is a different quantity and is not minimized by this study.
 
-Use the same instances and maintained model. Run ascending horizons from 0 through 13, with a declared per-horizon budget. The current solver stops at the first SAT, TIMEOUT, UNKNOWN or ERROR. It declares a minimum only if all earlier horizons were UNSAT and the first SAT plan passes independent replay.
+## Protocol used
 
-Start with instance 1 in a new output directory:
+Keep the supplied instances, maintained model and clingo version unchanged. Search horizons 0 through 13 in ascending order, with a declared 60-second limit per attempt. The solver stops at the first SAT, TIMEOUT, UNKNOWN or ERROR. It reports a minimum only if every shorter horizon is UNSAT and the selected SAT plan passes independent Python replay.
+
+The five desktop runs completed at 13, 11, 7, 10 and 6 steps. They contain 52 attempt records: 47 shorter-horizon UNSAT outcomes and five final SAT outcomes. All five saved plans have been independently replayed, including stock use, order completion and collisions. Full audit details are in `results/minimum-index.json`.
+
+## Inspect the existing evidence
 
 ```bash
-warehouse-plan solve instances/inst1.asp --max-horizon 13 --timeout 60 --out results/minimum-study-inst1-60s
+python scripts/summarize_minimum_study.py
+python scripts/check_frozen_results.py
 ```
 
-Repeat for instances 2–5 with separate output paths. At most 14 attempts can run per instance, so the configured wall-clock allowance can approach 14 minutes per instance. Actual runs stop sooner at the first unresolved bound or accepted solution. Keep the terminal open; this release prints its summary at completion rather than streaming each horizon.
+These commands audit the records and traces without repeating expensive course-instance search. Frozen CI also repeats the tiny example's three lower-horizon checks. Recorded UNSAT statuses are clingo conclusions, not standalone independently verified UNSAT certificates.
 
-## Interpret the result
+## Repeat a desktop search
 
-- **SAT, minimum true:** a checked shortest schedule under this exact finite model. Report the selected step count, action count, and all lower-horizon UNSAT outcomes.
-- **TIMEOUT/UNKNOWN/ERROR:** a minimum is not established. Keep the previously checked 13-step feasible plan as an upper bound. Preserve every attempted bound and any error.
-- **NO_PLAN_WITHIN_BOUND:** all attempted horizons were UNSAT. A result extending through horizon 13 would conflict with the existing feasible witness and must be investigated before making claims.
-- **A shorter schedule:** revalidate the saved plan and trace. Fewer individual actions alone do not establish a shorter makespan.
+Choose a new output directory. For example:
 
-Do not change the model, instances, solver version, or heuristics during this first comparison. Record the commit, source hashes, instance hashes, runtime platform, budget and statuses. Retain initial timeout records. Any later performance tuning belongs to a separate controlled revision.
+```bash
+warehouse-plan solve instances/inst1.asp --max-horizon 13 --timeout 60 --out results/my-inst1-minimum-repeat
+```
 
-A fixed-horizon UNSAT result alone is not automatically promoted by this application's flag to an optimality certificate. This study uses the existing explicit ascending-horizon proof rule and preserves all of its attempts. An accepted plan proves correctness only within the modeled discrete scenario, not physical warehouse safety.
+The allowance can approach 14 minutes per instance because up to 14 horizons can each use the per-attempt limit. Actual runs stop earlier at a solution or an unresolved bound. This release prints its command summary at completion rather than streaming each horizon.
+
+## Repeat the independent cross-check
+
+```bash
+python scripts/recheck_minimum_study.py --timeout 180 --out results/my-minimum-crosscheck.json
+```
+
+This solves every shorter horizon again without a forced plan. At the selected minimum it checks the saved winning actions in the ASP model, instead of repeating plan discovery. Every accepted fixed-plan result is also independently replayed by Python. The new output file must not already exist. This optional command can take several minutes and is not run on every CI build.
+
+## Interpret any future difference
+
+- SAT with the minimum flag true requires an uninterrupted prefix of shorter-horizon UNSAT results.
+- A timeout, unknown result or error leaves the minimum unresolved in that rerun; it does not invalidate a previously checked feasible plan.
+- UNSAT through a known feasible horizon conflicts with the saved witness and needs investigation before changing claims.
+- Fewer individual actions alone do not establish a shorter schedule.
+- Changing model rules, instances, solver configuration or versions belongs to a separately recorded revision. Keep the initial feasible schedules, timeout outcomes and minimum studies.
+
+These results concern the exact discrete model. They do not establish continuous-time safety, model correctness relative to every possible warehouse interpretation, real-robot performance, or solver-independent theorem certificates.

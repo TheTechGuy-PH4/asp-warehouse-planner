@@ -7,6 +7,7 @@ from warehouse_asp.domain import Instance, Action
 from warehouse_asp.replay import validate
 from warehouse_asp.solver import one_attempt
 from summarize_benchmarks import summarize
+from summarize_minimum_study import summarize as summarize_minimum, audit_recheck
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -39,6 +40,20 @@ def check():
         (Path(row["run_directory"]).name, row["instance"])
         for row in benchmark["instances"]
     )
+    minimum = summarize_minimum(ROOT)
+    saved_minimum = json.loads(
+        (ROOT / "results/minimum-index.json").read_text(encoding="utf-8")
+    )
+    if minimum != saved_minimum:
+        raise ValueError("Minimum-study index differs from the checked records.")
+    repeated = json.loads(
+        (ROOT / "results/minimum-cloud-recheck.json").read_text(encoding="utf-8")
+    )
+    checked = audit_recheck(repeated, minimum, ROOT)
+    folders.extend(
+        (Path(row["run_directory"]).name, row["instance"])
+        for row in minimum["instances"]
+    )
     for name, instance_name in folders:
         folder = ROOT / "results" / name
         instance = Instance.load(ROOT / "instances" / instance_name)
@@ -51,7 +66,7 @@ def check():
         if one_attempt(tiny, h, 10)["status"] != "UNSAT":
             raise ValueError(f"Lower horizon {h} not disproved.")
     print(
-        f'Verified {len(index["files"])} frozen files, {len(folders)} independent replay traces, original copies, and the three-step demo minimum.'
+        f'Verified {len(index["files"])} frozen files, {len(folders)} independent replay traces, original copies, {minimum["total_recorded_attempts"]} minimum-study records, {checked["unsat_reruns"]} fresh UNSAT reruns, and the three-step demo minimum.'
     )
 
 

@@ -24,7 +24,7 @@ The carry-persistence rule also lacks an explicit finite time domain. In the unc
 
 The unchanged class report describes 27 action atoms and an optimal generated plan. The saved artifact contains 24 actions. Its sequence matches the challenge example, and the original executable does not establish generation or optimality. The new documentation corrects those claims without rewriting or replacing the historical report.
 
-The provided challenge calls the worked example optimal. That source statement is recorded as attribution, not treated as a new solver proof. Our independently established optimum is the new three-step tiny example only.
+The provided challenge calls the worked example optimal. That source statement is recorded as attribution, not treated as a new solver proof. At the initial audit, the new three-step tiny example was the only independently established optimum. The later ascending-horizon studies now provide model-specific minimum results for all five supplied instances; see `docs/RESULTS.md`. This does not retroactively validate the submitted program as a planner.
 
 ## Maintained implementation
 
@@ -36,4 +36,4 @@ The independent Python checker enforces the same declared scenario semantics thr
 
 All five supplied instances now have independently replayed, freshly generated plans at horizon 13. Earlier cloud timeouts remain preserved; later desktop runs resolve instances 1 and 2. Their package and input hashes agree with the reviewed study source, and both schedules differ from the supplied worked example. Desktop verification and initial Linux/Windows CI passed.
 
-Shortest-plan certification remains open for all five course instances. The consolidated table combines different runtime platforms and budgets, so it does not support a timing ranking. Interactive browser review, third-party redistribution review and final public-readiness review remain open. Broad solver-performance or real-robot claims would be premature.
+Later ascending-horizon search records minima of 13, 11, 7, 10 and 6 steps, with all shorter horizons UNSAT. Each selected plan is independently replayed. The audit checks the complete recorded status sequences and source/input hashes; these logs are not standalone solver-independent UNSAT certificates. The consolidated table combines different runtime platforms and budgets, so it does not support a timing ranking. Interactive browser review, third-party redistribution review and final public-readiness review remain open. Broad solver-performance or real-robot claims would be premature.

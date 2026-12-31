@@ -1,8 +1,8 @@
 # Reproduce the checks
 
-Install the package in a fresh Python 3.11+ virtual environment with `python -m pip install -e .`. The application pins clingo 5.8.0. No GPU, MATLAB, Jupyter, database, or downloaded dataset is needed. Linux and Windows CI passed for the initial release and the desktop-results commit. The expanded checker also covers the two desktop traces; the 42-test suite includes seven benchmark-evidence regression tests.
+Install the package in a fresh Python 3.11+ virtual environment with `python -m pip install -e .`. The application pins clingo 5.8.0. No GPU, MATLAB, Jupyter, database, or downloaded dataset is needed. Linux and Windows CI passed for the initial release and the desktop-results commit. The expanded checker covers the desktop feasibility traces and all five minimum-study traces, with regression tests for false or incomplete minimum claims.
 
-Run `python -m unittest discover -s tests -v`, then `python scripts/check_frozen_results.py`. The latter verifies evidence hashes, independently reconstructs the two example traces and all five freshly generated course-instance traces, and proves the three smaller horizons of the tiny example UNSAT again.
+Run `python -m unittest discover -s tests -v`, then `python scripts/check_frozen_results.py`. The latter verifies evidence hashes, independently reconstructs the two example traces, five fixed-horizon feasibility traces and five selected minimum-study traces, and proves the three smaller horizons of the tiny example UNSAT again.
 
 `python scripts/audit_originals.py` verifies all 45 archived original hashes when that local archive exists. Without it, a clean clone can still audit the tracked original encoding and replay the extracted example. Absence of the local archive is reported explicitly.
 
@@ -34,4 +34,10 @@ Original copies use Git attributes that preserve their exact bytes and exempt th
 
 Run `python scripts/summarize_benchmarks.py` to verify the selected five-run index without repeating schedule search. The script reads instances 1–2 from `results/desktop-inst*-h13/` and instances 3–5 from `results/generated-inst*/`. `results/five-instance-probe.json` remains the original cloud probe, including its timeouts; it is not overwritten by the desktop successes.
 
-Both desktop runs identify initial source commit `9b57c6b`. Instance 2's Git status includes the earlier untracked result directory. Package-source hashes match across all five selected runs; mixed source versions are rejected. Comparison of wall times across these cloud and WSL runs is unsupported. For new shortest-plan experiments, follow `docs/MINIMUM_STUDY_PROTOCOL.md`.
+Both desktop runs identify initial source commit `9b57c6b`. Instance 2's Git status includes the earlier untracked result directory. Package-source hashes match across all five selected runs; mixed source versions are rejected. Comparison of wall times across these cloud and WSL runs is unsupported. For the completed studies and repeat experiments, follow `docs/MINIMUM_STUDY_PROTOCOL.md`.
+
+## Minimum-study audit
+
+`python scripts/summarize_minimum_study.py` audits the five selected schedules and all 52 desktop attempt records without repeating expensive searches. It requires an uninterrupted sequence of UNSAT horizons starting at zero, followed by the selected SAT horizon, matching source/input hashes, consistent action/metric records and complete independently replayed traces. It compares the reconstructed index with `results/minimum-index.json`.
+
+CI freezes all minimum-study outputs and checks their metadata and traces. It does not repeat all course-instance lower-horizon searches on every build. Optional `scripts/recheck_minimum_study.py` performs those fresh searches and checks each saved winning plan in ASP; its results are kept separate from the desktop discovery runs. Earlier time-limited reruns remain recorded. Neither a saved UNSAT status nor an independently repeated solver run is a standalone UNSAT proof certificate.
