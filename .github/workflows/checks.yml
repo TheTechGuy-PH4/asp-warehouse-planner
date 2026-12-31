@@ -14,8 +14,32 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
       - run: python -m pip install -e .
       - run: python -m unittest discover -s tests -v
+      - run: python scripts/check_viewer_javascript.py
       - run: python scripts/check_frozen_results.py
       - run: python scripts/audit_originals.py
       - run: python -m compileall -q src scripts tests
+
+  browser:
+    name: Chromium offline replay controls
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e ".[browser-test]"
+      - run: python -m playwright install --with-deps --only-shell chromium
+      - run: python -m unittest discover -s tests/browser -v
+        env:
+          VIEWER_SCREENSHOT_DIR: browser-artifacts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: replay-browser-screenshots
+          path: browser-artifacts/
+          if-no-files-found: ignore

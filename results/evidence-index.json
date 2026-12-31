@@ -43,8 +43,8 @@
     },
     {
       "path": "results/desktop-inst1-h13/replay.html",
-      "sha256": "54a2df10eb5c6a6eaa425c05832545c97fd0bc52cf12a9557d2b52269b3de84b",
-      "bytes": 15536
+      "sha256": "0e39d84ac4b1b4f33a3e0cb870535ea1baebd11f3e67d233394b5cba6aa3c28f",
+      "bytes": 15539
     },
     {
       "path": "results/desktop-inst1-h13/run.json",
@@ -73,8 +73,8 @@
     },
     {
       "path": "results/desktop-inst2-h13/replay.html",
-      "sha256": "7f8e50fb45385010ab249efaf09cf350fb2a8395e1655d33565f308a9afd78dd",
-      "bytes": 13278
+      "sha256": "08399eaf10f9bc74530a23a51af1b8eb2448e4c27d29eece09b5ec1ae42f3ea5",
+      "bytes": 13281
     },
     {
       "path": "results/desktop-inst2-h13/run.json",
@@ -108,8 +108,8 @@
     },
     {
       "path": "results/generated-inst3/replay.html",
-      "sha256": "7998db0de4ee82f5cd02aece51aa9c9ba057fbc925e6cadc22201d958dbc9373",
-      "bytes": 14184
+      "sha256": "cec6efc5b9149bc431a6bb14d30f9543d69e14ee148700c95337f9d20bb78624",
+      "bytes": 14187
     },
     {
       "path": "results/generated-inst3/run.json",
@@ -138,8 +138,8 @@
     },
     {
       "path": "results/generated-inst4/replay.html",
-      "sha256": "39aa08b3d540191e8a77215773c3679a901ff446ad9d71361925969c6f2c344f",
-      "bytes": 13000
+      "sha256": "a05b9b7c6680a4462321b8eaccc5580b95c771d45e50f5a768ad07b92cb79aac",
+      "bytes": 13003
     },
     {
       "path": "results/generated-inst4/run.json",
@@ -168,8 +168,8 @@
     },
     {
       "path": "results/generated-inst5/replay.html",
-      "sha256": "377e63e3e1aa335343e0f86e2f95ddae7d7257f03623044cac8d0b6a7656edf4",
-      "bytes": 14238
+      "sha256": "451d421fb9fbb85b3c8cadaf48a0ddf6678763742c7721cbc1019da6321e6f1c",
+      "bytes": 14241
     },
     {
       "path": "results/generated-inst5/run.json",
@@ -213,8 +213,8 @@
     },
     {
       "path": "results/minimum-study-inst1-60s/replay.html",
-      "sha256": "54a2df10eb5c6a6eaa425c05832545c97fd0bc52cf12a9557d2b52269b3de84b",
-      "bytes": 15536
+      "sha256": "0e39d84ac4b1b4f33a3e0cb870535ea1baebd11f3e67d233394b5cba6aa3c28f",
+      "bytes": 15539
     },
     {
       "path": "results/minimum-study-inst1-60s/run.json",
@@ -243,8 +243,8 @@
     },
     {
       "path": "results/minimum-study-inst2-60s/replay.html",
-      "sha256": "4eb40f35614f6a863cafa4e96f7da5bf9b2c17fe744395524429d8576465a392",
-      "bytes": 12049
+      "sha256": "a808a19484800c80bea51efd7d1f175e2da4c9da1249e427de0638fc479936d0",
+      "bytes": 12052
     },
     {
       "path": "results/minimum-study-inst2-60s/run.json",
@@ -273,8 +273,8 @@
     },
     {
       "path": "results/minimum-study-inst3-60s/replay.html",
-      "sha256": "878fa642eb3d5b4dcdfc6a874b776c4eef0ffcfa6d2c698285d3f73e098f0a02",
-      "bytes": 9889
+      "sha256": "78db39dfcb6be7513c995c9f517ec7116f423bd35965a0961fe07f93e9f1f8f7",
+      "bytes": 9892
     },
     {
       "path": "results/minimum-study-inst3-60s/run.json",
@@ -303,8 +303,8 @@
     },
     {
       "path": "results/minimum-study-inst4-60s/replay.html",
-      "sha256": "9986199ed16691655f2fb90c3c2631d30080140f41d144f7dc3c4cfe664fcfc6",
-      "bytes": 11150
+      "sha256": "2e6ff323ea5f7eab6975c0126d1bb4e1b054d44ae7883d1011d8db90e52d5371",
+      "bytes": 11153
     },
     {
       "path": "results/minimum-study-inst4-60s/run.json",
@@ -333,8 +333,8 @@
     },
     {
       "path": "results/minimum-study-inst5-60s/replay.html",
-      "sha256": "bcfb650d143f23c57883771d33f6a36be5b4583bf84d06af0c18e9917cfb0dd2",
-      "bytes": 9215
+      "sha256": "866d36c7d672ebfd988691daea21380a5ad872e8630898a7bf3f274d36efb112",
+      "bytes": 9218
     },
     {
       "path": "results/minimum-study-inst5-60s/run.json",
@@ -368,8 +368,8 @@
     },
     {
       "path": "results/reference-replay/replay.html",
-      "sha256": "2f232e8e9a3882b4f10bcacbc8579984e0760be56dfb7585cb2b7a022413ba40",
-      "bytes": 15536
+      "sha256": "9525baa40ee50d595a4878d51d34a151f64c2883e3bcde3b6e72a6c1003f1c06",
+      "bytes": 15539
     },
     {
       "path": "results/reference-replay/run.json",
@@ -398,8 +398,8 @@
     },
     {
       "path": "results/tiny-demo/replay.html",
-      "sha256": "2e6f76fc8cd9c01b3914ea59e980df640032ed33fb5cd6b436ec1255b0b7f0c4",
-      "bytes": 5422
+      "sha256": "359d655d869e1c865f5e656a482e3ce492224448a3e125093d9398e805796c4e",
+      "bytes": 5425
     },
     {
       "path": "results/tiny-demo/run.json",
@@ -410,6 +410,11 @@
       "path": "results/tiny-demo/trace.json",
       "sha256": "1a56ac4d8592afba452c03d0436310eaa1b984c4748cc50b53072f0762e59fbb",
       "bytes": 2620
+    },
+    {
+      "path": "results/viewer-regeneration.json",
+      "sha256": "f07c9e72e20049050f3f209a5b8f9298e81558f0170cfc49f865ac5351d83146",
+      "bytes": 7493
     }
   ]
 }
