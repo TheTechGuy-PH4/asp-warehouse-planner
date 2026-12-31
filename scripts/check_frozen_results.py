@@ -6,6 +6,7 @@ import json
 from warehouse_asp.domain import Instance, Action
 from warehouse_asp.replay import validate
 from warehouse_asp.solver import one_attempt
+from summarize_benchmarks import summarize
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -26,12 +27,18 @@ def check():
         ):
             raise ValueError(f'Historical copy changed: {row["destination"]}')
     folders = [("reference-replay", "inst1.asp"), ("tiny-demo", "tiny-demo.asp")]
-    probe = json.loads((ROOT / "results/five-instance-probe.json").read_text())
-    for name, result in probe["instances"].items():
-        if result["status"] == "SAT":
-            folders.append((f"generated-{Path(name).stem}", name))
-        if result["minimum_makespan_proven"]:
-            raise ValueError("A fixed-horizon probe cannot prove a minimum.")
+    benchmark = summarize(ROOT)
+    saved_index = json.loads(
+        (ROOT / "results/benchmark-index.json").read_text(encoding="utf-8")
+    )
+    if benchmark != saved_index:
+        raise ValueError(
+            "Consolidated benchmark index differs from its validated runs."
+        )
+    folders.extend(
+        (Path(row["run_directory"]).name, row["instance"])
+        for row in benchmark["instances"]
+    )
     for name, instance_name in folders:
         folder = ROOT / "results" / name
         instance = Instance.load(ROOT / "instances" / instance_name)

@@ -34,4 +34,6 @@ The independent Python checker enforces the same declared scenario semantics thr
 
 ## Outstanding work
 
-All five supplied instances parse. Fixed-horizon feasibility probes are saved, including timeouts. Fresh generation succeeds for instances 3, 4, and 5; instances 1 and 2 remain unresolved at the recorded budget. Full benchmark completion and shortest-plan certification remain open. The repository is an audited, runnable foundation; broad solver-performance or real-robot claims would be premature. Desktop tests, first remote CI, third-party redistribution review, and final public-readiness review remain separate steps.
+All five supplied instances now have independently replayed, freshly generated plans at horizon 13. Earlier cloud timeouts remain preserved; later desktop runs resolve instances 1 and 2. Their package and input hashes agree with the reviewed study source, and both schedules differ from the supplied worked example. Desktop verification and initial Linux/Windows CI passed.
+
+Shortest-plan certification remains open for all five course instances. The consolidated table combines different runtime platforms and budgets, so it does not support a timing ranking. Interactive browser review, third-party redistribution review and final public-readiness review remain open. Broad solver-performance or real-robot claims would be premature.

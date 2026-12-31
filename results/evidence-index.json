@@ -17,6 +17,71 @@
       "bytes": 459
     },
     {
+      "path": "results/benchmark-index.json",
+      "sha256": "ff7646472e0c18ee0a51e6cb783c997a13c6aaea40ac9ae06d1c3c07c7ba54c4",
+      "bytes": 5982
+    },
+    {
+      "path": "results/desktop-inst1-h13/final.svg",
+      "sha256": "21227a037c7842120694af7f8e8e6066c712fbe29849d2f8b55df620369664fc",
+      "bytes": 2527
+    },
+    {
+      "path": "results/desktop-inst1-h13/initial.svg",
+      "sha256": "0d5aa67ad65033906e2851017e31226f35abc0aae0b2d7f71eb7df9f684481a4",
+      "bytes": 2536
+    },
+    {
+      "path": "results/desktop-inst1-h13/plan.asp",
+      "sha256": "71c3498fb63f5b885bae86ec36cdd26366ec4247f5464f0f0242797ad9a4574a",
+      "bytes": 907
+    },
+    {
+      "path": "results/desktop-inst1-h13/replay.html",
+      "sha256": "54a2df10eb5c6a6eaa425c05832545c97fd0bc52cf12a9557d2b52269b3de84b",
+      "bytes": 15536
+    },
+    {
+      "path": "results/desktop-inst1-h13/run.json",
+      "sha256": "7111792d076a3a7ef189515246d1a48e8fc25e9131ac4b81ed5f1ff30fa7b332",
+      "bytes": 31857
+    },
+    {
+      "path": "results/desktop-inst1-h13/trace.json",
+      "sha256": "1489cfb1011c81946f51e5e0628b42d158d6988f9d092835c368edeca8693f61",
+      "bytes": 24587
+    },
+    {
+      "path": "results/desktop-inst2-h13/final.svg",
+      "sha256": "dfcf365206242cff09dfa4f10d7064a98a08dd9830d8854641418fd2e8bfcecc",
+      "bytes": 2401
+    },
+    {
+      "path": "results/desktop-inst2-h13/initial.svg",
+      "sha256": "29e6064fd77d01d4f557efac83235b01c63efba205ee202f7fdd564274e0f90e",
+      "bytes": 2412
+    },
+    {
+      "path": "results/desktop-inst2-h13/plan.asp",
+      "sha256": "430ce1a886f017f7bd5ccba929e9d640bb9af0e743b63315a37a7a6dece5d36e",
+      "bytes": 903
+    },
+    {
+      "path": "results/desktop-inst2-h13/replay.html",
+      "sha256": "7f8e50fb45385010ab249efaf09cf350fb2a8395e1655d33565f308a9afd78dd",
+      "bytes": 13278
+    },
+    {
+      "path": "results/desktop-inst2-h13/run.json",
+      "sha256": "363bea10d7db2f1877a272c5e743f661800a1b7296ced33c3c14d3046d5c3617",
+      "bytes": 26369
+    },
+    {
+      "path": "results/desktop-inst2-h13/trace.json",
+      "sha256": "f690cdbe49b8f9ac12408d7090834dd3f7e06fec5ee099c2bb5c6a8e8e3d953c",
+      "bytes": 19641
+    },
+    {
       "path": "results/five-instance-probe.json",
       "sha256": "c16cc3af78bf3299ad76e437e67632d4ac6754e3a520ac40336b7b2f755c423e",
       "bytes": 98747

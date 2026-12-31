@@ -26,6 +26,34 @@ The new tiny demo is solved in three steps; lower horizons 0, 1, 2 are proved UN
 
 Use a new output path. Record instance and plan hashes, source hashes, commit/dirty state, framework/interpreter versions, bounds, per-horizon limits, solver statuses, wall times, action counts, trace, and independent validation. Keep discovery separate from replay. Claim a minimum only after all smaller horizons are resolved UNSAT. Do not present a timeout as infeasibility or compare the original fixed facts with fresh search as equivalent tasks.
 
-## Pending desktop and publication work
+## Pending work at the initial audit
 
 Repeat installation and tests in The MadLab WSL environment; inspect the viewer in a browser; create the new repository privately; inspect its first CI run. Efficient generation and minimum certification across the five course instances remain open. Public release and any new research paper require an explicit evidence and attribution review. The original paper is not silently relabeled as a completed new experiment.
+
+## Desktop completion of five-instance feasibility study
+
+- Instance 1: SAT at horizon 13, with 24 individual robot actions.
+- Instance 2: SAT at horizon 13, with 24 individual robot actions.
+- Both runs allowed 60 seconds for grounding and solving.
+- Both generated schedules passed independent replay.
+- These results resolve the earlier time-limited feasibility attempts.
+- Together with the saved instance 3–5 results, all five course
+  instances now have independently checked 13-step schedules.
+- Minimum makespan remains unproven for these fixed-horizon runs.
+- The original coursework and earlier timeout records remain preserved.
+
+## Pushed desktop evidence and consolidated verification — 2026-12-30
+
+- Desktop evidence committed at `c84c8dfe56f724e54a4eb1de34ada430fec6ca82`.
+- Independent review reproduced both desktop traces exactly and checked all recorded action lists, metrics, instance hashes, and eight package-source hashes.
+- Instance 1: 13 steps, 24 actions, 18.513 seconds wall time.
+- Instance 2: 13 steps, 24 actions, 9.299 seconds wall time.
+- Both used a 60-second budget; timings are observations from The MadLab WSL.
+- Both generated action sequences differ from the supplied worked example.
+- Instance 1 recorded a clean tree; instance 2 recorded the untracked first result directory. Core package hashes match, and no clean-tree claim is made for the second run.
+- Preserved all earlier cloud outcomes. Cloud/desktop timings are not a controlled speed comparison.
+- Initial and desktop-results CI passed on Linux and Windows (runs 52906704147 and 52908573883).
+- Added a five-instance result index, consolidated verifier, seven regression tests and frozen coverage of both desktop runs.
+- Local expanded suite: 42 tests passed; 48 frozen files and seven replay traces verified.
+- All five instances have feasible 13-step schedules; minimum makespan remains unproven.
+- Added an ascending-horizon minimum-study protocol. Interactive viewer review and publication-scope review remain pending.

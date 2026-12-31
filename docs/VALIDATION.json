@@ -1,28 +1,54 @@
 {
   "revision_date_local": "2026-12-30",
   "timezone": "America/Phoenix",
-  "scope": "Cloud audit and package preparation; desktop and remote CI pending",
-  "unit_tests_passed": 35,
+  "scope": "Initial desktop verification plus consolidated post-push evidence review; minimum and public-readiness work remain open",
+  "unit_tests_passed": 42,
   "unit_tests_failed": 0,
   "original_archive_hashes_verified": 45,
   "tracked_original_files_verified": 13,
-  "frozen_evidence_files_verified": 35,
-  "independently_checked_trace_count": 5,
+  "frozen_evidence_files_verified": 48,
+  "independently_checked_trace_count": 7,
   "tiny_demo_minimum_makespan_proven": 3,
   "course_instance_fresh_generation_at_horizon_13": {
-    "inst1": "TIMEOUT",
-    "inst2": "TIMEOUT",
+    "inst1": "SAT, independently replayed",
+    "inst2": "SAT, independently replayed",
     "inst3": "SAT, independently replayed",
     "inst4": "SAT, independently replayed",
     "inst5": "SAT, independently replayed"
   },
-  "final_probe_timeout_seconds": 15,
   "minimum_proven_for_course_instances": false,
   "compileall_passed": true,
   "svg_preview_visually_inspected": true,
   "browser_interaction_review_completed": false,
-  "desktop_checks_completed": false,
-  "remote_ci_completed": false,
-  "github_repository_created": false,
-  "original_reports_modified": false
+  "desktop_checks_completed": true,
+  "remote_ci_completed": true,
+  "github_repository_created": true,
+  "original_reports_modified": false,
+  "desktop_core_unit_tests_passed": 35,
+  "new_benchmark_evidence_regression_tests_passed": 7,
+  "original_cloud_probe_timeout_seconds": 15,
+  "desktop_resolution_timeout_seconds": 60,
+  "github_visibility": "private",
+  "all_five_course_instances_feasible": true,
+  "wall_times_from_different_platforms_comparable": false,
+  "verified_ci_runs": [
+    {
+      "run_id": 52906704147,
+      "commit": "9b57c6b8864fd5a888a956d4904a0ad85808e00a",
+      "platforms": [
+        "Linux",
+        "Windows"
+      ],
+      "conclusion": "success"
+    },
+    {
+      "run_id": 52908573883,
+      "commit": "c84c8dfe56f724e54a4eb1de34ada430fec6ca82",
+      "platforms": [
+        "Linux",
+        "Windows"
+      ],
+      "conclusion": "success"
+    }
+  ]
 }
