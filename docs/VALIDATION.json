@@ -19,7 +19,7 @@
   "minimum_proven_for_course_instances": true,
   "compileall_passed": true,
   "svg_preview_visually_inspected": true,
-  "browser_interaction_review_completed": false,
+  "browser_interaction_review_completed": true,
   "desktop_checks_completed": true,
   "remote_ci_completed": true,
   "github_repository_created": true,
@@ -86,5 +86,7 @@
   "viewer_browser_dependency": "playwright==1.62.0",
   "viewer_regeneration_manifest": "results/viewer-regeneration.json",
   "viewer_scientific_records_recomputed": false,
-  "viewer_manual_desktop_confirmation_pending": true
+  "viewer_manual_desktop_confirmation_pending": false,
+  "viewer_desktop_confirmation": "User confirmed the corrected viewer renders and works.",
+  "viewer_header": "Symbolic planning"
 }
