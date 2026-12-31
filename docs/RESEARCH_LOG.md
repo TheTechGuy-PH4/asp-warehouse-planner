@@ -29,3 +29,15 @@ Use a new output path. Record instance and plan hashes, source hashes, commit/di
 ## Pending desktop and publication work
 
 Repeat installation and tests in The MadLab WSL environment; inspect the viewer in a browser; create the new repository privately; inspect its first CI run. Efficient generation and minimum certification across the five course instances remain open. Public release and any new research paper require an explicit evidence and attribution review. The original paper is not silently relabeled as a completed new experiment.
+
+## Desktop completion of five-instance feasibility study
+
+- Instance 1: SAT at horizon 13, with 24 individual robot actions.
+- Instance 2: SAT at horizon 13, with 24 individual robot actions.
+- Both runs allowed 60 seconds for grounding and solving.
+- Both generated schedules passed independent replay.
+- These results resolve the earlier time-limited feasibility attempts.
+- Together with the saved instance 3–5 results, all five course
+  instances now have independently checked 13-step schedules.
+- Minimum makespan remains unproven for these fixed-horizon runs.
+- The original coursework and earlier timeout records remain preserved.
