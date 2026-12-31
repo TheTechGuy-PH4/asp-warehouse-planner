@@ -26,7 +26,19 @@ Search is deliberately bounded: maximum accepted horizon 100; default 20. The ti
 
 ## Viewer verification
 
-SVG XML structure and safe JSON embedding are tested. A full browser screenshot and interaction check was not completed in this execution environment because its Chromium installation lacks the executable. Open the generated replay page on the desktop and verify slider, play/pause, text, and mobile layout before calling the interface visually verified.
+The initial HTML structure and SVG tests missed a JavaScript parse error; desktop review exposed a blank viewer. The corrected generator preserves JavaScript newline escapes. `scripts/check_viewer_javascript.py` compiles scripts from all 12 saved pages and a newly generated viewer using Node.js. The normal Linux/Windows CI jobs require this syntax check.
+
+A separate Chromium CI job executes the pages from local `file://` URLs. It verifies every saved slider frame against the trace, newly generated HTML, Play/Pause/resume/end/restart, final order counts, desktop/mobile layout and absence of external HTTP requests. It captures desktop/mobile screenshots as CI artifacts. The browser dependency is optional for ordinary planner use:
+
+```bash
+python -m pip install -e ".[browser-test]"
+python -m playwright install --with-deps --only-shell chromium
+python -m unittest discover -s tests/browser -v
+```
+
+These browser tests are separate from the 59 core tests; missing browser dependencies fail the dedicated job rather than silently skipping it. Node.js is required only for the developer syntax checker, not for offline replay in a normal browser.
+
+`results/viewer-regeneration.json` records previous/corrected HTML hashes, trace/plan/run hashes and the corrected generator hash. `scripts/check_viewer_outputs.py` verifies that each saved presentation is reproducible from its unchanged trace. Old experimental source hashes remain in run metadata, including the earlier renderer hash; they are not rewritten to imply a rerun. Fresh future experiments will record the corrected renderer's source hash as part of their new revision.
 
 Original copies use Git attributes that preserve their exact bytes and exempt them from whitespace rewriting/checking. Maintained source still receives normal LF normalization and staged-whitespace checks. This avoids altering CRLF coursework merely to satisfy a cosmetic check.
 

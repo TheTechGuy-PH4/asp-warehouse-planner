@@ -81,3 +81,15 @@ Repeat installation and tests in The MadLab WSL environment; inspect the viewer 
 - Added 17 minimum-evidence regression tests to the prior 42-test suite.
 - Core planning/replay package and original coursework remain unchanged.
 - Interactive browser review and third-party redistribution review remain open; the repository remains private.
+
+## Offline viewer defect and correction — 2026-12-30
+
+- Desktop review reported a blank warehouse and no response to the slider. The uploaded HTML exactly matches the prior instance-5 minimum viewer.
+- Node's JavaScript syntax check reproduces the failure: a Python multiline string converted escaped newlines into literal newlines inside JavaScript quoted strings. The whole script failed to parse before initial draw/event registration.
+- Corrected the template with a raw string. All 12 saved HTML viewers were regenerated from their existing trace files.
+- Preserved hashes of each previous HTML file and all unchanged run/plan/trace records in `results/viewer-regeneration.json`; prior HTML versions remain in Git history.
+- Run metadata retains the original experiment-source hashes. No scientific run or minimum search was repeated or relabeled as using the corrected renderer.
+- Added Node syntax checks for every saved viewer and a fresh generated page. Earlier tests checked document structure/escaping but did not execute the JavaScript.
+- Added four required Chromium browser checks covering all saved slider frames, a fresh generated viewer, Play/Pause/resume/restart/completion, mobile/desktop layout and offline operation. Screenshots are captured by CI.
+- Browser downloads are blocked in the local audit environment; actual Chromium interaction checks run in the dedicated CI job.
+- Frozen evidence now covers 83 files, including viewer-regeneration provenance.

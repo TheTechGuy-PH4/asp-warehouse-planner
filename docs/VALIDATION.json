@@ -6,7 +6,7 @@
   "unit_tests_failed": 0,
   "original_archive_hashes_verified": 45,
   "tracked_original_files_verified": 13,
-  "frozen_evidence_files_verified": 82,
+  "frozen_evidence_files_verified": 83,
   "independently_checked_trace_count": 12,
   "tiny_demo_minimum_makespan_proven": 3,
   "course_instance_fresh_generation_at_horizon_13": {
@@ -77,5 +77,14 @@
   "initial_cloud_minimum_recheck_budget_seconds": 60,
   "completed_cloud_minimum_recheck_budget_seconds": 180,
   "standalone_unsat_certificates_verified": false,
-  "minimum_claim_scope": "Exact supplied instances and maintained finite ASP model; based on recorded clingo bounded-search conclusions, reproduced separately. Not physical robot validation."
+  "minimum_claim_scope": "Exact supplied instances and maintained finite ASP model; based on recorded clingo bounded-search conclusions, reproduced separately. Not physical robot validation.",
+  "viewer_defect": "Python HTML template converted escaped newlines into literal newlines in JavaScript quoted strings.",
+  "viewer_saved_presentations_regenerated": 12,
+  "viewer_javascript_syntax_scripts_checked": 13,
+  "viewer_browser_suite_tests": 4,
+  "viewer_browser_suite_required_in_ci": true,
+  "viewer_browser_dependency": "playwright==1.62.0",
+  "viewer_regeneration_manifest": "results/viewer-regeneration.json",
+  "viewer_scientific_records_recomputed": false,
+  "viewer_manual_desktop_confirmation_pending": true
 }

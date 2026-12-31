@@ -11,3 +11,7 @@ Incorporate The MadLab results for instances 1–2, preserve the earlier timeout
 ### Minimum-makespan study
 
 Audit all five ascending-horizon studies, establishing model-specific minima of 13, 11, 7, 10 and 6 steps. Preserve 52 desktop attempt records and independently replay the selected plans. Add strict minimum-evidence auditing, reproduction support and regression checks; retain earlier feasible schedules and timeouts. The objective is schedule length, not total robot actions. No standalone UNSAT certificates or real-robot claims are added.
+
+### Offline replay rendering fix
+
+Fix JavaScript string escaping in the Python HTML generator. Literal newlines inside quoted JavaScript prevented startup, leaving the warehouse and details blank while the native slider still moved. Regenerate all 12 saved viewers from their unchanged traces, record presentation provenance, and add JavaScript compilation plus real Chromium interaction tests. Planning results, minimum-study logs and original coursework are preserved.

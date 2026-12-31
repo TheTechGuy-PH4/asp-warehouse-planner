@@ -31,7 +31,7 @@ def viewer(instance, replay):
 <section><label for="step">Time step <output id="number"></output></label><p><button id="play">Play</button> <input id="step" type="range" min="0" value="0"></p><div id="details"></div></section></div></main>
 <script id="data" type="application/json">"""
         + payload
-        + """</script><script>
+        + r"""</script><script>
 'use strict';const d=JSON.parse(document.getElementById('data').textContent),s=document.getElementById('scene'),slider=document.getElementById('step');let timer=null;
 const ns='http://www.w3.org/2000/svg';function add(tag,attrs,text){let e=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=text;s.appendChild(e);}
 slider.max=d.replay.frames.length-1;s.setAttribute('viewBox',`0 0 ${d.width*100} ${d.height*100}`);

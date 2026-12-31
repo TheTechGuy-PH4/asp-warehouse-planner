@@ -7,6 +7,7 @@ from warehouse_asp.domain import Instance, Action
 from warehouse_asp.replay import validate
 from warehouse_asp.solver import one_attempt
 from summarize_benchmarks import summarize
+from check_viewer_outputs import check as check_viewers
 from summarize_minimum_study import summarize as summarize_minimum, audit_recheck
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -61,6 +62,10 @@ def check():
         saved = json.loads((folder / "trace.json").read_text())
         if observed != saved:
             raise ValueError(f"Replay mismatch: {name}")
+    if check_viewers(ROOT) != len(folders):
+        raise ValueError(
+            "Viewer regeneration manifest does not cover all frozen traces."
+        )
     tiny = (ROOT / "instances/tiny-demo.asp").read_text()
     for h in range(3):
         if one_attempt(tiny, h, 10)["status"] != "UNSAT":

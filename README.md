@@ -90,6 +90,7 @@ A time step is an abstract synchronized action slot, not a measured second. The 
 ```bash
 python -m unittest discover -s tests -v
 python scripts/check_frozen_results.py
+python scripts/check_viewer_outputs.py
 python scripts/summarize_benchmarks.py
 python scripts/summarize_minimum_study.py
 python scripts/audit_originals.py
@@ -97,6 +98,8 @@ python -m compileall -q src scripts tests
 ```
 
 The original-file audit verifies all 45 hashes when the ignored local archive is present. In a clean clone, it verifies the tracked historical encoding and reports the archive as unavailable. Frozen-result checking covers 12 traces: the supplied example, tiny demo, five fixed-horizon course plans and five selected minimum schedules. It verifies the evidence manifest, original copies, consolidated records, shorter-horizon status sequences and saved independent cross-check records; it repeats the tiny demo's lower-horizon solves. Larger UNSAT conclusions are not standalone proof certificates. Initial desktop verification passed 35 tests; the maintained regression suite is expanded with each evidence revision. Linux and Windows CI passed for the earlier releases. The repository remains private.
+
+The viewer regression checks also compile all generated JavaScript and execute the saved pages in Chromium CI, including slider, playback, completion and mobile layout. For local browser-test setup, see [reproducibility](docs/REPRODUCIBILITY.md). Corrected presentations are regenerated from the preserved traces; scientific run metadata retains its original source version.
 
 ## Files
 
