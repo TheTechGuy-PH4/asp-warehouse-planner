@@ -25,7 +25,7 @@ def viewer(instance, replay):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Warehouse plan replay</title>
 <style>body{margin:0;background:#fff;color:#142335;font:17px system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:24px}h1{font-size:1.8rem}p{line-height:1.5}.layout{display:grid;grid-template-columns:1fr 1fr;gap:24px}svg{width:100%;max-height:65vh}button,input{font:inherit;padding:8px}input{width:65%}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f5f8;padding:12px;font-size:14px}.legend{font-size:14px}@media(max-width:650px){.layout{grid-template-columns:1fr}}text{font:14px system-ui;fill:#142335}</style>
-<main><p>MotherLand Technologies · Symbolic planning</p><h1>Warehouse plan replay</h1>
+<main><p>Symbolic planning</p><h1>Warehouse plan replay</h1>
 <p>Robots collect shelves and deliver their products to assigned stations. A time step can contain actions by several robots. This view displays checked discrete states, not a physical robot simulation.</p>
 <div class="layout"><section><svg id="scene" role="img" aria-label="Warehouse state"></svg><p class="legend">Blue circles: robots · amber squares: shelves · pale gray: highways · station labels: delivery destinations. The top row has y = 1.</p></section>
 <section><label for="step">Time step <output id="number"></output></label><p><button id="play">Play</button> <input id="step" type="range" min="0" value="0"></p><div id="details"></div></section></div></main>

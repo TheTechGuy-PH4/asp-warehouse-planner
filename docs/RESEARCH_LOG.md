@@ -93,3 +93,9 @@ Repeat installation and tests in The MadLab WSL environment; inspect the viewer 
 - Added four required Chromium browser checks covering all saved slider frames, a fresh generated viewer, Play/Pause/resume/restart/completion, mobile/desktop layout and offline operation. Screenshots are captured by CI.
 - Browser downloads are blocked in the local audit environment; actual Chromium interaction checks run in the dedicated CI job.
 - Frozen evidence now covers 83 files, including viewer-regeneration provenance.
+
+## Replay desktop confirmation and header preference — 2026-12-30
+
+- The user confirmed that rendering and controls work after the JavaScript fix.
+- Removed “MotherLand Technologies” from the screen header, retaining “Symbolic planning,” as requested.
+- Regenerated all 12 presentations and refreshed their hashes; scientific records remain preserved.

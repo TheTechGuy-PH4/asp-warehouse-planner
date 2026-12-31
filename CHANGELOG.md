@@ -15,3 +15,7 @@ Audit all five ascending-horizon studies, establishing model-specific minima of 
 ### Offline replay rendering fix
 
 Fix JavaScript string escaping in the Python HTML generator. Literal newlines inside quoted JavaScript prevented startup, leaving the warehouse and details blank while the native slider still moved. Regenerate all 12 saved viewers from their unchanged traces, record presentation provenance, and add JavaScript compilation plus real Chromium interaction tests. Planning results, minimum-study logs and original coursework are preserved.
+
+### Replay header
+
+Remove the company name from the replay header while retaining “Symbolic planning.” Regenerate all 12 saved viewers and their presentation provenance.
