@@ -14,9 +14,9 @@ The course submission is preserved as historical evidence. Its embedded schedule
 - A command line interface that saves plans, checked traces, source hashes, and an offline replay page.
 - A new two-cell example with a **proven minimum of three time steps**.
 - Independent validation of the **provided 13-step, 24-action worked example**.
-- Five unchanged course instances and recorded generation outcomes and search time limits.
+- Five unchanged course instances, five freshly generated checked plans, and preserved earlier time-limit outcomes.
 
-**The five-instance benchmark is unfinished.** Fresh fixed-horizon searches produced checked plans for instances 3, 4, and 5; instances 1 and 2 reached the recorded time limits. This is a working planning and verification foundation, not evidence that the new solver has solved all five instances efficiently. No new shortest-plan claim is made for those instances. See [results and limits](docs/RESULTS.md).
+**All five supplied course instances now have independently checked 13-step schedules.** Instances 1–2 were resolved on The MadLab desktop after earlier cloud attempts timed out; instances 3–5 use the preserved cloud runs. The five schedules use 24, 24, 22, 22, and 23 individual robot actions, respectively. **Shortest makespan remains unproven for these instances.** See [results and limits](docs/RESULTS.md) and the [next study protocol](docs/MINIMUM_STUDY_PROTOCOL.md).
 
 ## See a checked warehouse state
 
@@ -82,11 +82,12 @@ A time step is an abstract synchronized action slot, not a measured second. The 
 ```bash
 python -m unittest discover -s tests -v
 python scripts/check_frozen_results.py
+python scripts/summarize_benchmarks.py
 python scripts/audit_originals.py
 python -m compileall -q src scripts tests
 ```
 
-The original-file audit verifies all 45 hashes when the ignored local archive is present. In a clean clone, it verifies the tracked historical encoding and reports the archive as unavailable. Frozen-result checking replays both saved plans and rechecks the tiny example's lower-horizon proofs. CI runs these checks on Linux and Windows; its first remote result is pending until the repository is created and pushed.
+The original-file audit verifies all 45 hashes when the ignored local archive is present. In a clean clone, it verifies the tracked historical encoding and reports the archive as unavailable. Frozen-result checking covers seven traces: the supplied example, the tiny demo, and all five generated course-instance plans. It also verifies 48 evidence files, original copies, consolidated run metadata, and the tiny example's lower-horizon proofs. Initial desktop verification passed 35 tests; the expanded evidence suite adds seven regression tests. Linux and Windows CI passed for the initial release and desktop-results commit. The repository remains private.
 
 ## Files
 
